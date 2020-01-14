@@ -1,1 +1,1 @@
-Welcome to the Python-pamokos wiki!
+Čia rasite dalį Python kurso pamokų!
