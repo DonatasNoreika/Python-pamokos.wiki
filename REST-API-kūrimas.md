@@ -1,6 +1,6 @@
-REST API kūrimas:
+### REST API kūrimo kodas
 
-'''
+```python
 from flask import Flask, jsonify, request
 from calendar import isleap
 
@@ -23,4 +23,19 @@ def keliamieji(metai):
 
 if __name__ == '__main__':
     app.run()
-'''
+```
+
+### Sukurto REST API panaudojimo kodas
+
+```python
+import requests
+import json
+
+payload = {'vardas': 'Donatas', 'pavarde': 'Noreika', 'amzius': 2000}
+r = requests.post('http://127.0.0.1:5000/', json=payload)
+dictionary = json.loads(r.text)
+print(dictionary)
+```
+
+
+
