@@ -1,6 +1,6 @@
 REST API kūrimas:
 
-`
+'''
 from flask import Flask, jsonify, request
 from calendar import isleap
 
@@ -23,4 +23,4 @@ def keliamieji(metai):
 
 if __name__ == '__main__':
     app.run()
-`
+'''
