@@ -71,3 +71,32 @@ with open("delfi naujienos.csv", "w", encoding="UTF-8", newline='') as failas:
         except:
             pass
 ```
+
+# Pavyzdys Nr. 2
+
+### Norimo gamintojo parduodamų telefonų išrinkimas iš svetainės
+
+```python
+import csv
+
+from bs4 import BeautifulSoup
+import requests
+
+source = requests.get('https://shop.telia.lt/telefonai/?filter=brand:samsung').text
+soup = BeautifulSoup(source, 'html.parser')
+
+blokai = soup.find_all('div', class_ = 'card card__product card--anim js-product-compare-product')
+
+with open("Telia Samsung telefonai.csv", "w", encoding="UTF-8", newline='') as failas:
+    csv_writer = csv.writer(failas)
+    csv_writer.writerow(['Modelis', 'Mėnesio kaina', 'Kaina'])
+
+    for blokas in blokai:
+        try:
+            pavadinimas = blokas.find('a', class_ = 'card__title js-product-name-truncate').text.strip()
+            men_kaina = blokas.find('div', class_ = 'pull-left').span.text.strip()
+            kaina = blokas.find('span', class_ = 'price--marker').next_element.next_element.next_element.next_element.span.text.strip()
+            csv_writer.writerow([pavadinimas, men_kaina, kaina])
+        except:
+            pass
+```
