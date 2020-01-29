@@ -1,6 +1,6 @@
 Kaip nuskaityti norimą svetainės bloką (pirmą):
 
-'''python
+'''Python
 from bs4 import BeautifulSoup
 import requests
 
