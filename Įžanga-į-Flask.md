@@ -61,3 +61,23 @@ if __name__ == "__main__":
 </body>
 </html>
 ```
+
+Įdėkime į šabloną šiek tiek logikos:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skaičiavimai</title>
+</head>
+<body>
+<h1>Skaičiavimai: </h1>
+{%for x in range(10)%}
+{%if x % 2 == 0 %}
+<p>{{x}}</p>
+{% endif %}
+{%endfor%}
+</body>
+</html>
+```
