@@ -29,3 +29,20 @@ def user(name):
 if __name__ == "__main__":
     app.run()
 ```
+
+## Kaip sukurti ir panaudoti HTML šabloną:
+
+**Main **faile:
+
+```python
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/<name>")
+def user(name):
+    return f"Labas, {name}"
+
+if __name__ == "__main__":
+    app.run()
+```
