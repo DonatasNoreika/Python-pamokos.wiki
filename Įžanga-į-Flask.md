@@ -117,3 +117,55 @@ if __name__ == "__main__":
 </body>
 </html>
 ```
+
+## Kaip perduoti duomenis iš svetainės į programą:
+
+**app.py** faile:
+
+```python
+from flask import Flask, request, render_template
+app = Flask(__name__)
+
+
+@app.route("/login", methods=['GET', 'POST'])
+def login():
+    if request.method == "POST":
+        vardas = request.form['vardas']
+        return render_template("greetings.html", vardas=vardas)
+    else:
+        return render_template("login.html")
+
+
+if __name__ == "__main__":
+    app.run()
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prisijungimas</title>
+</head>
+<body>
+<form action="#" method="post">
+    <p>Vardas:</p>
+    <p><input type="text" name="vardas"/></p>
+    <p><input type="submit" value="submit"/></p>
+</form>
+</body>
+</html>
+```
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sveikiname</title>
+</head>
+<body>
+<h1>{{vardas}}, sveikiname prisijungus!</h1>
+</body>
+</html>
+```
