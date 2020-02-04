@@ -126,7 +126,6 @@ if __name__ == "__main__":
 from flask import Flask, request, render_template
 app = Flask(__name__)
 
-
 @app.route("/login", methods=['GET', 'POST'])
 def login():
     if request.method == "POST":
@@ -139,6 +138,8 @@ def login():
 if __name__ == "__main__":
     app.run()
 ```
+
+**templates/login.html** faile:
 
 ```html
 <!DOCTYPE html>
@@ -156,6 +157,8 @@ if __name__ == "__main__":
 </body>
 </html>
 ```
+
+**templates/greetings.html** faile:
 
 ```html
 <!DOCTYPE html>
