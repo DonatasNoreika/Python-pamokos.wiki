@@ -15,6 +15,7 @@ if __name__ == "__main__":
     app.run(debug=True)
 ```
 
+
 **templates/home.html** failas:
 
 ```html
@@ -142,3 +143,21 @@ if __name__ == "__main__":
 </html>
 ```
 
+**templates/isleap.html** failas:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Is Leap</title>
+</head>
+<body>
+    {% if calendar.isleap(year) %}
+    <p>Keliamieji</p>
+    {% else %}
+    <p>Nekeliamieji</p>
+    {% endif %}
+</body>
+</html>
+```
