@@ -81,3 +81,8 @@ if __name__ == "__main__":
 </body>
 </html>
 ```
+
+## Kaip kintamuosius perkelti į šabloną:
+
+**Main** faile:
+
