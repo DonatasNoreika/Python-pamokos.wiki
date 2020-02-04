@@ -99,3 +99,21 @@ def home():
 if __name__ == "__main__":
     app.run()
 ```
+
+**templates/index.html** faile:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sarašas</title>
+</head>
+<body>
+<h1>Žmonių sarašas: </h1>
+{%for vardas in sarasas%}
+<p>{{vardas}}</p>
+{% endfor %}
+</body>
+</html>
+```
