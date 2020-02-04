@@ -32,7 +32,7 @@ if __name__ == "__main__":
 
 ## Kaip sukurti ir panaudoti HTML šabloną:
 
-**Main **faile:
+**Main** faile:
 
 ```python
 from flask import Flask
