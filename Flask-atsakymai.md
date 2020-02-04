@@ -64,3 +64,40 @@ if __name__ == "__main__":
 </html>
 ```
 
+## 3 užduotis:
+
+**main.py** failas:
+
+```python
+from flask import Flask, render_template
+import calendar
+
+app = Flask(__name__)
+
+@app.route("/keliamieji")
+def leap():
+    return render_template("leap.html", calendar = calendar)
+
+if __name__ == "__main__":
+    app.run(debug=True)
+```
+
+**templates/leap.html** failas:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Leap</title>
+</head>
+<body>
+    {% for year in range(1900, 2100) %}
+    {% if calendar.isleap(year) %}
+    {{year}}
+    {% endif %}
+    {% endfor %}
+</body>
+</html>
+```
+
