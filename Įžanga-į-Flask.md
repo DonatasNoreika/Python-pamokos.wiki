@@ -46,3 +46,18 @@ def user(name):
 if __name__ == "__main__":
     app.run()
 ```
+
+**templates/index.html** faile:
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mano Puslapis</title>
+</head>
+<body>
+<h1>Labas, pasauli!</h1>
+</body>
+</html>
+```
