@@ -18,7 +18,7 @@ Programos reikalavimai:
 * Perdaryti klasę _Biudzetas_ taip, kad vietoje dviejų sąrašų _pajamos_ ir _islaidos_ būtų naudojamas vienas – _zurnalas_, kuriame būtų saugomi tiek pajamų, tiek išlaidų objektai.
 * Atitinkamai perdaryti klasės _Biudzetas_ metodus _gauti_balansa_ ir _gauti_ataskaita_ kad pasiėmus įrašą iš žurnalo, atpažintų, ar tai yra pajamos ar išlaidos (pvz., panaudojus isinstance() metodą) ir atitinkamai atliktų veiksmus.  
 * Į klasę _PajamuIrasas_ papildomai pridėti savybes _siuntejas_ ir _papildoma_informacija_, kurias vartotojas galėtų įrašyti.
-* Į klasę _PajamuIrasas_ papildomai pridėti savybes _atsiskaitymo_budas_ ir _isigyta_preke_ar_paslauga_, kurias vartotojas galėtų įrašyti.
+* Į klasę _PajamuIrasas_ papildomai pridėti savybes _atsiskaitymo_budas_ ir _isigyta_preke_paslauga_, kurias vartotojas galėtų įrašyti.
 
 # 3 etapas:
 * Padaryti, kad vartotojui būtų leista ištrinti norimą pajamų ar išlaidų įrašą.
