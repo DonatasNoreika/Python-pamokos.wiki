@@ -1,8 +1,10 @@
-# 1 dalis:
-* Sukurti programą, kuri mokėtų saugoti pajamų ir išlaidų įrašus
-* Pajamas ir išlaidas įveda vartotojas
-* 
-* 
+# 1 etapas:
+Sukurti programą, kuri leistų vartotojui:
+* Įvesti savo pajamas ir išlaidas
+* Peržiūrėti savo balansą
+* Peržiūrėti visų pajamų ir išlaidų ataskaitą
+
+
 
 # 2 dalis:
 
