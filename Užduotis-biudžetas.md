@@ -17,7 +17,7 @@ Programos reikalavimai:
 * Sukurti tėvinę klasę _Irasas_, kurioje būtų savybės _suma_ ir _kategorija_, iš kurios klasės _PajamuIrasas_ ir _IslaiduIrasas_ paveldėtų visas savybes.
 * Perdaryti klasę _Biudzetas_ taip, kad vietoje dviejų sąrašų _pajamos_ ir _islaidos_ būtų naudojamas vienas – _zurnalas_, kuriame būtų saugomi tiek pajamų, tiek išlaidų objektai.
 * Atitinkamai perdaryti klasės _Biudzetas_ metodus _gauti_balansa_ ir _gauti_ataskaita_ kad pasiėmus įrašą iš žurnalo, atpažintų, ar tai yra pajamos ar išlaidos (pvz., panaudojus isinstance() metodą) ir atitinkamai atliktų veiksmus.  
-* Į klasę _PajamuIrasas_ papildomai pridėti savybes _ar_gauta_i_saskaita_ ir _papildoma_informacija_, kurias vartotojas galėtų įrašyti.
+* Į klasę _PajamuIrasas_ papildomai pridėti savybes _siuntejas_ ir _papildoma_informacija_, kurias vartotojas galėtų įrašyti.
 * Į klasę _PajamuIrasas_ papildomai pridėti savybes _atsiskaitymo_budas_ ir _isigyta_preke_ar_paslauga_, kurias vartotojas galėtų įrašyti.
 
 # 3 etapas:
@@ -26,7 +26,7 @@ Programos reikalavimai:
 * Tam rekomenduojama kiekvienam pajamų ar išlaidų įrašui sukurti unikalų ID (kurį nurodžius būtų redaguojamas ar trinamas įrašas). Jį galima būtų kurti panaudojant statinį, su kiekvieno objekto sukūrimu vienetu padidinamu klasės kintamuoju.
 
 # 4 etapas:
-* Padaryti validaciją vartotojo įvedamiems duomenims. Pvz, vietoje sumos įvedus žodį, programa ne lūžtų, o paprašyti dar kartą įvesti duomenis teisingai.
+* Padaryti validaciją vartotojo įvedamiems duomenims. Pvz, vietoje sumos įvedus žodį, programa ne lūžtų, o paprašytų dar kartą įvesti duomenis teisingai.
 * Padaryti, kad pajamų ir išlaidų žurnalas uždarius programą nedingtų, o būtų išsaugotas faile, ir kitą kartą būtų automatiškai atidarytas. Tam galima panaudoti Pickle, csv/txt failus, duomenų bazes, JSON ar kitokias struktūras.
 
 # Papildomai:
