@@ -18,7 +18,9 @@ Programos reikalavimai:
 * Padaryti, kad vartotojui būtų leista paredaguoti norimą pajamų ar išlaidų įrašą.
 * Tam rekomenduojama kiekvienam pajamų ar išlaidų įrašui sukurti unikalų ID (kurį nurodžius būtų redaguojamas ar trinamas įrašas). Jį galima būtų kurti panaudojant statinį, su kiekvieno objekto sukūrimu vienetu padidinamu klasės kintamuoju.
 
-# 3 dalis:
+# 3 etapas:
+* Sukurti tėvinę klasę _Irasas_, kurioje būtų savybės _suma_ ir _kategorija_, iš kurios klasės _PajamuIrasas_ ir _IslaiduIrasas_ paveldėtų visas savybes.
+* Perdaryti klasę _Biudzetas_ taip, kad vietoje dviejų sąrašų _pajamos_ ir _islaidos_ būtų naudojamas vienas – _zurnalas_, kuriame būtų saugomi tiek pajamų, tiek išlaidų objektai.
+* Atitinkamai perdaryti klasės _Biudzetas_ metodus _gauti_balansa_ ir _gauti_ataskaita_ kad pasiėmus įrašą iš žurnalo, atpažintų, ar tai yra pajamos ar išlaidos (pvz., panaudojus isinstance() metodą) ir atitinkamai atliktų veiksmus.  
 
-
-# 4 dalis:
+# 4 etapas:
