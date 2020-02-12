@@ -26,3 +26,11 @@ Programos reikalavimai:
 * Į klasę _PajamuIrasas_ papildomai pridėti savybes _atsiskaitymo_budas_ ir _isigyta_preke_ar_paslauga_, kurias vartotojas galėtų įrašyti.
 
 # 4 etapas:
+* Padaryti validaciją vartotojo įvedamiems duomenims. Pvz, vietoje sumos įvedus žodį, programa ne lūžtų, o paprašyti dar kartą įvesti duomenis teisingai.
+* Padaryti, kad pajamų ir išlaidų žurnalas uždarius programą nedingtų, o būtų išsaugotas faile, ir kitą kartą būtų automatiškai atidarytas. Tam galima panaudoti Pickle, csv/txt failus, duomenų bazes, JSON ar kitokias struktūras.
+
+# Papildomai:
+* Visiems programos metodams sukurti UNIT testus
+* Sukurti programos logerį/logerius
+* Sukurti grafinę vartotojo sąsają (su Tkinter, Flask, ar dar kuo)
+* Padaryti, kad balansui pasiekus minusą, būtų išsiunčiamas el. laiškas nurodytu adresu
