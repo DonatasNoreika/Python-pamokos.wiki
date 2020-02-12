@@ -10,10 +10,13 @@ Programos reikalavimai:
 * Klasėje _Biudzetas_ turi būti metodai _ivesti_pajamas_ ir _ivesti_islaidas_, kuriuos iškvietus atitinkamai būti sukuriami objektai su vartotojo įvestais duomenimis ir įdėti į atitinkamą sąrašą (pajamų ar išlaidų).
 * Klasėje _Biudzetas_ turi būti metodas _gauti_balansa_, kuris atitinkamai gražintų dabartinį sąskaitos balansą. Taip pat metodas _gauti_ataskaita_, kurį iškvietus, būtų atspausdinti visų pajamų ir išlaidų įrašai: _data_, jų tipas (pajamos ar išlaidos, _suma_, _kategorija_.
 * Klasės _PajamuIrasas_ ir _IslaiduIrasas_ turi savybes _suma_ ir _kategorija_, taip pat _data_, kuri automatiškai išsaugo įrašo sukūrimo datą ir laiką.
-* Faile _main_ pradžioje galima kurti objektus ir kviesti metodus (įvesti pajamas bei išlaidas, rodyti balansą ar ataskaitą). Galiausiai _main_ faile turėtų atsirasti visa logika, susijusi su vartotojo meniu ir jo duomenų suvedimu. 
+* Faile _main_ pradžioje galima kurti objektus ir kviesti metodus (įvesti pajamas bei išlaidas, rodyti balansą ar ataskaitą). Galiausiai _main_ faile turėtų atsirasti visa logika, susijusi su vartotojo meniu ir jo duomenų suvedimu.
+* Pajamos ir išlaidos kol kas niekur fiziškai nesaugoma, todėl uždarius programą, turės būti sukuriami iš naujo.
 
 # 2 etapas:
-
+* Padaryti, kad vartotojui būtų leista ištrinti norimą pajamų ar išlaidų įrašą.
+* Padaryti, kad vartotojui būtų leista paredaguoti norimą pajamų ar išlaidų įrašą.
+* Tam rekomenduojama kiekvienam pajamų ar išlaidų įrašui sukurti unikalų ID (kurį nurodžius būtų redaguojamas ar trinamas įrašas). Jį galima būtų kurti panaudojant statinį, su kiekvieno objekto sukūrimu vienetu padidinamu klasės kintamuoju.
 
 # 3 dalis:
 
