@@ -8,6 +8,3 @@
 
 
 # 4 dalis:
-
-
-# 5 dalis:
