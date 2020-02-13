@@ -34,4 +34,4 @@ Programos reikalavimai:
 * Visiems programos metodams sukurti UNIT testus
 * Sukurti programos logerį/logerius
 * Sukurti grafinę vartotojo sąsają (su Tkinter, Flask, ar dar kuo)
-* Padaryti, kad balansui pasiekus minusą, būtų išsiunčiamas el. laiškas nurodytu adresu
+* Padaryti, kad balansui pasiekus minusą, būtų išsiunčiamas perspėjimo el. laiškas nurodytu adresu
