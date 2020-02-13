@@ -27,7 +27,8 @@ Programos reikalavimai:
 
 # 4 etapas:
 * Padaryti validaciją vartotojo įvedamiems duomenims. Pvz, vietoje sumos įvedus žodį, programa ne lūžtų, o paprašytų dar kartą įvesti duomenis teisingai. Galima panaudoti Regex, Try/Except, get/set metodus ir kt.
-* Padaryti, kad pajamų ir išlaidų žurnalas uždarius programą ne dingtų, o būtų išsaugotas faile, ir kitą kartą būtų automatiškai atidarytas. Tam galima panaudoti Pickle, csv/txt failus, duomenų bazes, JSON ar kitokias struktūras.
+* Padaryti, kad pajamų ir išlaidų žurnalas uždarius programą ne dingtų, o būtų išsaugotas faile, ir kitą kartą būtų automatiškai atidarytas. Tam galima panaudoti Pickle, csv/txt failus, duomenų bazes, JSON ar kitokias struktūras. Į failą greičiausiai teks saugoti ir kiekvieno įrašo ID.
+* Padaryti naują meniu punktą, kurį pasirinkus būtų išvalyti visi programos duomenys (visi pajamų ir išlaidų įrašai).
 
 # Papildomai:
 * Visiems programos metodams sukurti UNIT testus
