@@ -26,8 +26,8 @@ Programos reikalavimai:
 * Tam rekomenduojama kiekvienam pajamų ar išlaidų įrašui sukurti unikalų ID (kurį nurodžius būtų redaguojamas ar trinamas įrašas). Jį galima būtų kurti panaudojant statinį, su kiekvieno objekto sukūrimu vienetu padidinamu klasės kintamuoju.
 
 # 4 etapas:
-* Padaryti validaciją vartotojo įvedamiems duomenims. Pvz, vietoje sumos įvedus žodį, programa ne lūžtų, o paprašytų dar kartą įvesti duomenis teisingai. Galima panaudoti Regex, Try/Except, get/set metodus...
-* Padaryti, kad pajamų ir išlaidų žurnalas uždarius programą nedingtų, o būtų išsaugotas faile, ir kitą kartą būtų automatiškai atidarytas. Tam galima panaudoti Pickle, csv/txt failus, duomenų bazes, JSON ar kitokias struktūras.
+* Padaryti validaciją vartotojo įvedamiems duomenims. Pvz, vietoje sumos įvedus žodį, programa ne lūžtų, o paprašytų dar kartą įvesti duomenis teisingai. Galima panaudoti Regex, Try/Except, get/set metodus ir kt.
+* Padaryti, kad pajamų ir išlaidų žurnalas uždarius programą ne dingtų, o būtų išsaugotas faile, ir kitą kartą būtų automatiškai atidarytas. Tam galima panaudoti Pickle, csv/txt failus, duomenų bazes, JSON ar kitokias struktūras.
 
 # Papildomai:
 * Visiems programos metodams sukurti UNIT testus
