@@ -18,3 +18,4 @@
 * Priskaičiuotos palūkanos paskaičiuojamos pagal tokią formulę: mėnesio likutis * vartotojo palūkanų norma / 12
 * Bendra mokėtina suma paskaičiuojama prie mėnesio likučio pridėjus priskaičiuotas palūkanas
 
+![https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg)
