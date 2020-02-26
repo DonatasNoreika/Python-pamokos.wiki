@@ -17,4 +17,3 @@
 * Mėnesio likutis paskaičiuojamas kiekvieną mėnesį atimant iš likučio gražintiną sumą
 * Priskaičiuotos palūkanos paskaičiuojamos pagal tokią formulę: mėnesio likutis * vartotojo palūkanų norma / 12
 * Bendra mokėtina suma paskaičiuojama prie mėnesio likučio pridėjus priskaičiuotas palūkanas
-
