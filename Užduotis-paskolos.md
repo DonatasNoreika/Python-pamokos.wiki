@@ -14,4 +14,5 @@
 * Iš vartotojo pasiimame: sumą, terminą ir palūkanų normą (procentais)
 * Gražintina suma (stabili, mokama kas mėn.) paskaičiuojama vartotojo įvestą sumą padalinus iš termino (mėnesių).
 * Gražintina suma (stabili, mokama kas mėn.) paskaičiuojama vartotojo įvestą sumą padalinus iš termino (mėnesių).
-* Likutis paskaičiuojamas kiekvieną mėnesį atimant iš likučio gražintiną sumą
+* Mėnesio likutis paskaičiuojamas kiekvieną mėnesį atimant iš likučio gražintiną sumą
+* Priskaičiuotos palūkanos paskaičiuojamos pagal tokią formulę: mėnesio likutis * vartotojo palūkanų norma / 12
