@@ -30,8 +30,8 @@ Linijinio mokėjimo grafiko pavyzdys:
 ![https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg)
 
 # 2 etapas
-* Padaryti, kad kiekvieną kartą paskaičiuojant paskolos mokėjimo grafiką, jis būtų išsaugomas .csv faile.
 * Padaryti meniu punktą, kurį pasirinkus visų prieš tai įvestų užklausų informaciją
+* Padaryti, kad kiekvieną kartą paskaičiuojant paskolos mokėjimo grafiką, jis būtų išsaugomas .csv faile.
 
 # 3 etapas
 * Sukurti papildomą meniu punktą, kurį pasirinkus įvestos paskolos duomenys būtų išsiųsti vartotojo nurodytu el. pašto adresu.
