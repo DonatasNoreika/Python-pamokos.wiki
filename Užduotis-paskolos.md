@@ -2,15 +2,19 @@
 
 ## Sukurti programą, kuri:
 * Leistų vartotojui įvesti norimos paskolos sumą, palūkanas, terminą
-* Užklausus atspausdintų įvestos norimos paskolos duomenis, bendrą palūkanų ir sumos, kurią iš viso reikės gražinti, sumą
-* Užklausus atspausdintų visų prieš tai įvestų užklausų informaciją
+* Užklausus atspausdintų įvestos norimos paskolos duomenis, bendrą palūkanų sumą bei bendrą gražintiną sumą
 * Užklausus atspausdintų detalų paskutinės paskolos mokėjimo grafiką (lentelę)
+* Užklausus atspausdintų visų prieš tai įvestų užklausų informaciją
 
 ## Galima vartotojo meniu struktūra:
-
+1. Įvesti paskolos duomenis
+2. Parodyti paskolos informaciją
+3. Parodyti paskolos mokėjimo grafiką
+4. Parodyti visas įvestas paskolas
 
 ## Galima programos struktūra:
-* Klasė Paskolos, kuriame saugomas paskolų sąrašas, tame pačiame faile galima sudėti ir vartotojo įvedimo logiką
+* Klasė main, kurioje yra viso bendravimo su vartotoju logika
+* Klasė Paskolos, kurioje saugomas visų įvestų paskolų sąrašas ir reikalingi metodai (pvz., kviečiami vartotojo iš main)
 * Klasė Paskola su savybėmis suma, terminas, palūkanos
 * Joje yra metodas paskolos_informacija(), kuris parodo paskolos informaciją (suma, terminas, palūkanos), mokėtinų palūkanų sumą bei bendrą mokėtiną sumą
 * Joje yra metodas mokejimo_grafikas(), kuris parodo visą mokėjimo grafiko informaciją (lentelę)
@@ -24,3 +28,5 @@
 * Mėnesio bendra mokėtina suma paskaičiuojama prie mėnesio likučio pridėjus priskaičiuotas palūkanas
 
 ![https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg)
+
+# 1 etapas
