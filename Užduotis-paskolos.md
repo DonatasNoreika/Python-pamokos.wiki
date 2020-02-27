@@ -36,6 +36,8 @@ Linijinio mokėjimo grafiko pavyzdys:
 # 3 etapas
 * Padaryti, kad išjungus programą, įvesti duomenys nedingtų (pickle?)
 * Sukurti grafinę vartotojo sąsają su Flask
+* Padaryti, kad Flask atvaizduotų visą mokėjimo grafiką (Pandas?)
+* Padaryti, kad būtų atvaizduoti norimi grafikai apie paskolą (Matplotlib, Searborn)
 
 # 4 etapas
 Padaryti validaciją vartotojo įvedamiems duomenims. Pvz, vietoje sumos įvedus žodį, programa ne lūžtų, o paprašytų dar kartą įvesti duomenis teisingai. Galima panaudoti Regex, Try/Except, get/set metodus ir kt.
