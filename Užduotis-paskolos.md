@@ -16,7 +16,7 @@
 * Klasė Paskola su savybėmis suma, terminas, palūkanos
 * Joje yra metodas paskolos_informacija(), kuris parodo paskolos informaciją (suma, terminas, palūkanos), mokėtinų palūkanų sumą bei bendrą mokėtiną sumą
 * Joje yra metodas mokejimo_grafikas(), kuris parodo visą mokėjimo grafiko informaciją (lentelę)
-* Klasė Paskolos, kurioje saugomas visų įvestų paskolų sąrašas ir reikalingi metodai (pvz., kviečiami vartotojo iš main)
+* Klasė Paskolos, kurioje saugomas visų įvestų paskolų sąrašas ir reikalingi metodai (pvz., kviečiami vartotojo iš main) - pradžioje nebūtina, tačiau ateityje bus reikalinga, tad verta sukurti iškart
 
 ## Paskolos mokėjimo grafiko skaičiavimo logika:
 * Iš vartotojo pasiimame: sumą, terminą ir palūkanų normą (procentais)
@@ -30,13 +30,14 @@ Linijinio mokėjimo grafiko pavyzdys:
 ![https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg)
 
 # 2 etapas
-* Padaryti meniu punktą, kurį pasirinkus visų prieš tai įvestų užklausų informaciją
+* Padaryti meniu punktą, kurį pasirinkus, parodytų visų prieš tai įvestų užklausų informaciją (papildomai galima padaryti, kad jas galima būtų koreguoti, atspausdinti pasirinktos paskolos išsamią informaciją bei mokėjimo grafiką)
 * Padaryti, kad kiekvieną kartą paskaičiuojant paskolos mokėjimo grafiką, jis būtų išsaugomas .csv faile.
 
 # 3 etapas
-* Sukurti papildomą meniu punktą, kurį pasirinkus įvestos paskolos duomenys būtų išsiųsti vartotojo nurodytu el. pašto adresu.
-* Paskolos mokėjimo grafiko skaičiavimo metodui sukurkite UNIT testą su keliomis bandomosiomis paskolomis
+* Padaryti, kad išjungus programą, įvesti duomenys nedingtų (pickle?)
+* Sukurti grafinę vartotojo sąsają su Flask
 
 # 4 etapas
-* Sukurti grafinę vartotojo sąsają su Flask
+* Sukurti papildomą meniu punktą, kurį pasirinkus įvestos paskolos duomenys būtų išsiųsti vartotojo nurodytu el. pašto adresu.
 * Sukurti programos logerį/logerius
+* Paskolos mokėjimo grafiko skaičiavimo metodui sukurkite UNIT testą su keliomis bandomosiomis paskolomis
