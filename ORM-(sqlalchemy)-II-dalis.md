@@ -30,4 +30,19 @@ class Vaikas(Base):
 
 Base.metadata.create_all(engine)
 ```
+## Kaip sukurti sesiją su sukurta DB 
+(engine importuoti iš sqlalchemy ORM klasės, jei ji kitame faile)
 
+```python
+Session = sessionmaker(bind=engine)
+session = Session()
+```
+
+## Kaip įrašyti tėvą ir jo vaiką (Crud)
+
+```python
+vaikas = Vaikas(vardas="Vaikas", pavarde="Tevaika", mokymo_istaiga = "Čiurlionio gimnazija")
+tevas = Tevas(vardas="Tevas", pavarde="Tevaika", vaikas=vaikas)
+session.add(tevas)
+session.commit()
+```
