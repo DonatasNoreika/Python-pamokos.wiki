@@ -136,3 +136,12 @@ tevas.vaikai[0].vardas = "Vaikas 1"
 session.commit()
 ```
 
+## Kaip gauti vaiko tėvą
+
+```python
+vaikas = session.query(Vaikas).get(1)
+print(vaikas.tevas.vardas)
+```
+
+## Kaip ištrinti tėvo vaiką
+
