@@ -1,2 +1,4 @@
-# ORM (sqlalchemy) II dalis
+# ORM (sqlalchemy) II dalis - ryšiai
+
+# Many To One
 
