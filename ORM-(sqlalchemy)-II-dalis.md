@@ -55,7 +55,7 @@ vaikas = Vaikas(vardas="Naujas vaikas", pavarde="Tevaika")
 tevas = session.query(Tevas).get(1)
 tevas.vaikas = vaikas
 session.commit()
-``
+```
 
 Pakeisti tėvo vaiko duomenis:
 
