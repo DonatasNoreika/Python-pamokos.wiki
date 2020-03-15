@@ -144,4 +144,11 @@ print(vaikas.tevas.vardas)
 ```
 
 ## Kaip ištrinti tėvo vaiką
+(vaikas lieka, nes nenustatytas "cascade" trynimas, tik be tėvo ID)
 
+```python
+tevas = session.query(Tevas).get(1)
+vaikas1 = tevas.vaikai[0]
+tevas.vaikai.remove(vaikas1)
+session.commit()
+```
