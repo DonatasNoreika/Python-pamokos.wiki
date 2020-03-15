@@ -218,3 +218,22 @@ session.add(tevas1)
 session.add(tevas2)
 session.commit()
 ```
+
+## Kaip peržiūrėti susijusius įrašus
+
+Kaip gauti visus tėvo vaikus:
+
+```python
+tevas = session.query(Tevas).get(2)
+for vaikas in tevas.vaikai:
+    print(vaikas.vardas, vaikas.pavarde)
+```
+
+Kaip gauti visus vaiko tėvus:
+
+```python
+vaikas = session.query(Vaikas).get(1)
+for tevas in vaikas.tevai:
+    print(tevas.vardas, tevas.pavarde)
+```
+
