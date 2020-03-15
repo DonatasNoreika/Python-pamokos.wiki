@@ -46,3 +46,13 @@ tevas = Tevas(vardas="Tevas", pavarde="Tevaika", vaikas=vaikas)
 session.add(tevas)
 session.commit()
 ```
+
+## Kaip pakeisti tėvo ar vaiko duomenis (cRUd)
+Priskirti naują vaiką:
+
+```python
+vaikas = Vaikas(vardas="Naujas vaikas", pavarde="Tevaika")
+tevas = session.query(Tevas).get(1)
+tevas.vaikas = vaikas
+session.commit()
+```
