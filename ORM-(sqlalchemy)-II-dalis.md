@@ -55,4 +55,21 @@ vaikas = Vaikas(vardas="Naujas vaikas", pavarde="Tevaika")
 tevas = session.query(Tevas).get(1)
 tevas.vaikas = vaikas
 session.commit()
+``
+
+Pakeisti tėvo vaiko duomenis:
+
+```python
+tevas = session.query(Tevas).get(1)
+tevas.vaikas.pavarde = "Naujapavardaitis"
+session.commit()
+```
+
+## Kaip ištrinti tėvą (cruD)
+(vaikas lieka, nes nenustatytas "cascade trynimas")
+
+```python
+tevas = session.query(Tevas).get(1)
+session.delete(tevas)
+session.commit()
 ```
