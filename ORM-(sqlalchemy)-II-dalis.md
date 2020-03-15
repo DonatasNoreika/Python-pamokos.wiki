@@ -128,4 +128,11 @@ for vaikas in tevas.vaikai:
 ```
 
 ## Kaip redaguoti tėvo vaikus (crUd)
+redaguojamas pirmo (0) vaiko vardas:
+
+```python
+tevas = session.query(Tevas).get(1)
+tevas.vaikai[0].vardas = "Vaikas 1"
+session.commit()
+```
 
