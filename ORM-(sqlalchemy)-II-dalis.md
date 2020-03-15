@@ -237,3 +237,19 @@ for tevas in vaikas.tevai:
     print(tevas.vardas, tevas.pavarde)
 ```
 
+Kaip pakeisti tėvo vaiko įrašą:
+
+```python
+tevas = session.query(Tevas).get(2)
+tevas.vaikai[0].vardas = "Vaikas 1"
+session.commit()
+```
+
+Kaip ištrinti tėvo vaiko įrašą:
+
+```python
+tevas = session.query(Tevas).get(2)
+vaikas1 = tevas.vaikai[0]
+tevas.vaikai.remove(vaikas1)
+session.commit()
+```
