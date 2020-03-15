@@ -152,3 +152,7 @@ vaikas1 = tevas.vaikai[0]
 tevas.vaikai.remove(vaikas1)
 session.commit()
 ```
+
+# Many To Many
+(kiekvienas tėvas gali turėti po daug vaikų. Kiekvienas vaikas gali turėti po daug tėvų)
+
