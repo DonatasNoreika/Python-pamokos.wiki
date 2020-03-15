@@ -74,3 +74,7 @@ session.delete(tevas)
 session.commit()
 ```
 
+# One To Many
+(kiekvienas tėvas gali turėti po daug vaikų. Atvirkščiai - kiekvienas vaikas gali turėti tik vieną tėvą)
+
+
