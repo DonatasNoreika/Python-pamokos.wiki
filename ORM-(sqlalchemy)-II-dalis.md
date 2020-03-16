@@ -253,3 +253,11 @@ vaikas1 = tevas.vaikai[0]
 tevas.vaikai.remove(vaikas1)
 session.commit()
 ```
+# Užduotys
+# 1 užduotis (pagal DB 4 paskaitoje pateiktą bibliotekos DB pavyzdį)
+
+Su sqlalchemy sukurti bibliotekos programą (viskas turi būti atlikta per python kodą, o ne tiesiogiai kuriant db). Lentelės (sqlalchemy klasės): skaitytojas, autorius, knyga ir nuomos_sutartis.
+
+# 2 užduotis (pagal DB 4 paskaitoje pateiktą užduotį)
+
+Su sqlalchemy sukurti sąskaitų programą (viskas turi būti atlikta per python kodą, o ne tiesiogiai kuriant db). Lentelės (sqlalchemy klasės): asmuo, bankas ir sąskaita.
