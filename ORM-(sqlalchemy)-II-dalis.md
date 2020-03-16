@@ -264,4 +264,8 @@ Su sqlalchemy sukurti bibliotekos programą (viskas turi būti atlikta per pytho
 
 Su sqlalchemy sukurti sąskaitų programą (viskas turi būti atlikta per python kodą, o ne tiesiogiai kuriant db). Lentelės (sqlalchemy klasės): asmuo, bankas ir sąskaita.
 
+
+***
+
+
 [Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/tree/master/Programos/SqlAlchemy-II%20-%20biblioteka%2C%20s%C4%85skaitos)
