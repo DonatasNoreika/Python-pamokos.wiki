@@ -53,27 +53,32 @@ class VaikasForm(FlaskForm):
     submit = SubmitField('Įvesti')
 ```
 
-```python
-from flask_wtf import FlaskForm
-from wtforms import StringField, SubmitField
-from wtforms.validators import DataRequired
-from wtforms_sqlalchemy.fields import QuerySelectField
-import app
+## Formos html failas:
 
-def vaikas_query():
-    return app.Vaikas.query
+Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedimo formos. Vaiko laukas įvedamas, kaip bet kuris kitas laukas. Jo logika pasiimama iš formos python failo ir vietoje įprasto įvedimo lauko, jis tampa pasirinkimų lauku.
 
-class TevasForm(FlaskForm):
-    vardas = StringField('Numeris', [DataRequired()])
-    pavarde = StringField('Pavardė', [DataRequired()])
-    vaikas = QuerySelectField(query_factory=vaikas_query, allow_blank=True, get_label="vardas", get_pk=lambda obj: str(obj))
-    submit = SubmitField('Įvesti')
+```html
+{% extends "base.html" %}
 
+{% block content %}
 
-class VaikasForm(FlaskForm):
-    vardas = StringField('Numeris', [DataRequired()])
-    pavarde = StringField('Pavardė', [DataRequired()])
-    submit = SubmitField('Įvesti')
+<form method="post" action="#">
+    {{ form.hidden_tag() }}
+    <div class="form-group">
+        {{ form.vardas.label(class="form-control-label") }}
+        {{ form.vardas(class="form-control") }}
+    </div>
+    <div class="form-group">
+        {{ form.pavarde.label(class="form-control-label") }}
+        {{ form.pavarde(class="form-control") }}
+    </div>
+    <div class="form-group">
+        {{ form.vaikas.label(class="form-control-label") }}
+        {{ form.vaikas(class="form-control") }}
+    </div>
+    {{ form.submit }}
+</form>
+{% endblock %}
 ```
 
 ## Pilnas kodas:
