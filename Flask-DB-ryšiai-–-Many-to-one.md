@@ -22,7 +22,32 @@ class Vaikas(db.Model):
     pavarde = db.Column("Pavardė", db.String)
 ```
 
+## Formos python failas:
 
+Tam, kad tėvo formoje galėtume turėti pasirenkamą vaiko lauką, turime panaudoti QuerySelectField lauką. Atkreipkite dėmesį, kad jį reikia importuoti iš wtforms_sqlalchemy.fields, o ne wtforms. Šio lauko parametruose turime nurodyti query_factory=, kuriam sukuriame specialią funkciją su gražinta vaikų užklausa (Vaikas.query, priekyje pridėtas app, nes importuotas visas app failas, kad pasiektume vaiko ir tėvo objektus).
+
+```python
+from flask_wtf import FlaskForm
+from wtforms import StringField, SubmitField
+from wtforms.validators import DataRequired
+from wtforms_sqlalchemy.fields import QuerySelectField
+import app
+
+def vaikas_query():
+    return app.Vaikas.query
+
+class TevasForm(FlaskForm):
+    vardas = StringField('Numeris', [DataRequired()])
+    pavarde = StringField('Pavardė', [DataRequired()])
+    vaikas = QuerySelectField(query_factory=vaikas_query, allow_blank=True, get_label="vardas", get_pk=lambda obj: str(obj))
+    submit = SubmitField('Įvesti')
+
+
+class VaikasForm(FlaskForm):
+    vardas = StringField('Numeris', [DataRequired()])
+    pavarde = StringField('Pavardė', [DataRequired()])
+    submit = SubmitField('Įvesti')
+```
 
 ## Pilnas kodas:
 
