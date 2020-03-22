@@ -108,6 +108,48 @@ Kadangi tėvas gali daug vaikų (laukas vaikas), kas tiesiog yra objektai, kiekv
 {% endblock %}
 ```
 
+## Flask funkcijos:
+
+Pradžioje truputį pakeičiama DB nuorodos nurodymo kodą. Tai reikalinga tam, kad nemestų thread klaidų:
+
+```python
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///' + os.path.join(basedir, 'data.sqlite?check_same_thread=False')                                        
+```
+
+**Tėvų atvaizdavimo:**
+
+```python
+@app.route("/tevai")
+def parents():
+    try:
+        visi_tevai = Tevas.query.all()
+    except:
+        visi_tevai = []
+    return render_template("tevai.html", visi_tevai=visi_tevai)
+```
+
+**Tėvų pridėjimo:**
+1. Dekoratoriuje aprašome, kad funkcija naudos ir GET ir POST metodus (duomenų priėjimui iš formos).
+2. Funkcijos pradžioje inicijuojame duomenų bazę (db.create_all()). Tai reikalinga norint sukurti duomenų bazę, kai jos nėra.
+3. Inicijuojamas tėvo formos objektas (forma = forms.TevasForm(), pradžioje rašoma forms, nes failo pradžioje yra importuota forms klasė).
+4. Patvirtinus formą (if forma.validate_on_submit()), inicijuojamas tėvo objektas su duomenimis iš formos. Atkreipkite dėmesį, kad vaiko objektas priskiriamas ne tiesiogiai, o per vaikas_id lauką).
+5. Tėvo objektas pridedamas į sesiją (db.session.add(naujas_tevas)) ir sesija išsaugoma (db.session.commit()). 
+6. Galiausiai nukreipiama į parents funkciją (return redirect(url_for('parents'))), kuri atidaro tėvų puslapį.
+7. Pagrindinis (apatinis) return nukreipia į tėvo pridėjimo puslapį, pasiimdamas formos duomenis (render_template("prideti_teva.html", form=forma)).
+
+```python
+@app.route("/naujas_tevas", methods=["GET", "POST"])
+def new_parent():
+    db.create_all()
+    forma = forms.TevasForm()
+    if forma.validate_on_submit():
+        naujas_tevas = Tevas(vardas=forma.vardas.data, pavarde=forma.pavarde.data, vaikas_id=forma.vaikas.data.id)
+        db.session.add(naujas_tevas)
+        db.session.commit()
+        return redirect(url_for('parents'))
+    return render_template("prideti_teva.html", form=forma)
+```
+
 ## Pilnas kodas:
 
 [tevas-vaikai-flask](https://github.com/DonatasNoreika/tevas-vaikai-flask)
