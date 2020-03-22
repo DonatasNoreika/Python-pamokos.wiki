@@ -25,28 +25,23 @@ class Vaikas(db.Model):
 
 ## Formos python failas:
 
-Tam, kad tėvo formoje galėtume turėti pasirenkamą vaiko lauką, turime panaudoti QuerySelectField lauką. Atkreipkite dėmesį, kad jį reikia importuoti iš wtforms_sqlalchemy.fields, o ne wtforms. Štai ką reiškia šio lauko argumentai:
-* query_factory nurodome funkciją su gražinama vaikų užklausa (Vaikas.query, priekyje pridėtas app, nes importuotas visas app failas, kad pasiektume vaiko ir tėvo objektus). 
-* allow_blank nustatome reikšmę True. Tai reiškia, kad tėvui leidžiama ir nepasirinkti jokio vaiko.
+Tam, kad tėvo formoje galėtume turėti pasirenkamą vaikų lauką, turime panaudoti QuerySelectMultipleField lauką (panašus, kaip Many2one atveju naudojamas QuerySelectField). Atkreipkite dėmesį, kad jį reikia importuoti iš wtforms_sqlalchemy.fields, o ne wtforms. Štai ką reiškia šio lauko argumentai:
+* query_factory nurodome visų vaikų užklausą (app.Vaikas.query.all, priekyje pridėtas app, nes importuotas visas app failas, kad pasiektume vaiko ir tėvo objektus). 
 * get_label nurodoma, kokį vaiko lauką norime matyti, pasirinkdami vaiką tėvo formoje.
 * get_pk nurodome, kad laukas pasiimtų vaiko id, kaip stringą. Tam parašome lambda funkciją (lambda obj: str(obj)). Čia galima naudoti ir paprastą funkciją.
 
 ```python
 from flask_wtf import FlaskForm
-from wtforms import StringField, SubmitField
-from wtforms.validators import DataRequired
-from wtforms_sqlalchemy.fields import QuerySelectField
+from wtforms import StringField, IntegerField, SubmitField, SelectField
+from wtforms.validators import DataRequired, Email, InputRequired
+from wtforms_sqlalchemy.fields import QuerySelectField, QuerySelectMultipleField
 import app
-
-def vaikas_query():
-    return app.Vaikas.query
 
 class TevasForm(FlaskForm):
     vardas = StringField('Numeris', [DataRequired()])
     pavarde = StringField('Pavardė', [DataRequired()])
-    vaikas = QuerySelectField(query_factory=vaikas_query, allow_blank=True, get_label="vardas", get_pk=lambda obj: str(obj))
+    vaikai = QuerySelectMultipleField(query_factory=app.Vaikas.query.all, get_label="vardas", get_pk=lambda obj: str(obj))
     submit = SubmitField('Įvesti')
-
 
 class VaikasForm(FlaskForm):
     vardas = StringField('Numeris', [DataRequired()])
