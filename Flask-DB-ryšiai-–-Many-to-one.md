@@ -84,3 +84,7 @@ Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedi
 ## Pilnas kodas:
 
 [flask-tevas-vaikas](https://github.com/DonatasNoreika/flask-tevas-vaikas)
+
+# Užduotis
+
+Padaryti sąskaitų programą pagal DB 4 užduotį (objektai: asmenys, bankai, sąskaitos).
