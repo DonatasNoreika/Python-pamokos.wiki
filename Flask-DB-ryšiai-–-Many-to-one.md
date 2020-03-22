@@ -1,4 +1,4 @@
-# Many to one ryšio įgyvendinimas su Flask
+# Many2One ryšio įgyvendinimas su Flask
 
 ## Sqlalchemy dalis:
 
