@@ -322,6 +322,3 @@ def new_parent():
 
 [tevai-vaikai-flask](https://github.com/DonatasNoreika/tevai-vaikai-flask)
 
-# Užduotis
-
-Padaryti sąskaitų programą pagal DB 4 užduotį (objektai: asmenys, bankai, sąskaitos).
