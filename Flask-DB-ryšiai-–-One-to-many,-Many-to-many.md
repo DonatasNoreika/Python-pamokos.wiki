@@ -79,7 +79,7 @@ Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedi
 
 ## Tėvų atvaizdavimo html kodas:
 
-Kadangi tėvas gali turėti vaiką (laukas vaikas), kas tiesiog yra objektas, kiekvieną kartą tikriname, ar šis laukas užpildytas. Jei jis ne tuščias, atvaizduojame tėvui priskirto vaiko vardą (tevas.vaikas.vardas) ir pavardę (tevas.vaikas.pavarde).
+Kadangi tėvas gali daug vaikų (laukas vaikas), kas tiesiog yra objektai, kiekvieną kartą tikriname, ar šis laukas užpildytas. Jei jis ne tuščias, praiteruojame (prasukame for ciklą) per visus tėvo vaikus (per tėvo lauką vaikai tevas.vaikai) ir atvaizduojame kiekvieno vaiko vardą (vaikas.vardas) ir pavardę (vaikas.pavarde).
 
 Žemiau yra nuorodos į flask metodus, skirtus tėvo įrašo ištrynimui ir redagavimui, taip pat – naujo tėvo įvedimui.
 
@@ -93,12 +93,13 @@ Kadangi tėvas gali turėti vaiką (laukas vaikas), kas tiesiog yra objektas, ki
 <hr>
 <p>{{tevas.vardas}}</p>
 <p>{{tevas.pavarde}}</p>
-{% if tevas.vaikas %}
-<p>Vaikas:</p>
-<p>{{tevas.vaikas.vardas}} {{tevas.vaikas.pavarde}}</p>
+{% if tevas.vaikai %}
+<p>Vaikai:</p>
+{% for vaikas in tevas.vaikai %}
+<p>{{vaikas.vardas}} {{vaikas.pavarde}}</p>
+{% endfor %}
 {% endif %}
-<a href="{{ url_for('delete', id=tevas['id']) }}">Ištrinti</a>
-<a href="{{ url_for('update', id=tevas['id']) }}">Redaguoti</a>
+
 {% endfor %}
 {% endif %}
 <hr>
@@ -109,7 +110,7 @@ Kadangi tėvas gali turėti vaiką (laukas vaikas), kas tiesiog yra objektas, ki
 
 ## Pilnas kodas:
 
-[flask-tevas-vaikas](https://github.com/DonatasNoreika/flask-tevas-vaikas)
+[tevas-vaikai-flask](https://github.com/DonatasNoreika/tevas-vaikai-flask)
 
 # Užduotis
 
