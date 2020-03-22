@@ -51,7 +51,7 @@ class VaikasForm(FlaskForm):
 
 ## Formos html failas:
 
-Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedimo formos. Vaiko laukas įvedamas, kaip bet kuris kitas laukas. Jo logika pasiimama iš formos python failo ir vietoje įprasto įvedimo lauko, jis tampa pasirinkimų lauku.
+Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedimo formos. Vaikų laukas įvedamas, kaip bet kuris kitas laukas. Jo logika pasiimama iš formos python failo ir vietoje įprasto įvedimo lauko, jis tampa kelių pasirinkimų lauku (kelis variantus formoje galima pasirinkti laikant nuspaustą klaviatūros mygtuką CTRL).
 
 ```jinja
 {% extends "base.html" %}
@@ -69,8 +69,8 @@ Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedi
         {{ form.pavarde(class="form-control") }}
     </div>
     <div class="form-group">
-        {{ form.vaikas.label(class="form-control-label") }}
-        {{ form.vaikas(class="form-control") }}
+        {{ form.vaikai.label(class="form-control-label") }}
+        {{ form.vaikai(class="form-control") }}
     </div>
     {{ form.submit }}
 </form>
