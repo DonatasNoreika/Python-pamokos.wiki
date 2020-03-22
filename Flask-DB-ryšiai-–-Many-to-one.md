@@ -83,6 +83,9 @@ Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedi
 
 ## Tėvų atvaizdavimo html kodas:
 
+Kadangi tėvas gali turėti vaiką (laukas vaikas), kas tiesiog yra objektas, kiekvieną kartą tikriname, ar šis laukas užpildytas. Jei jis ne tuščias, atvaizduojame tėvui priskirto vaiko vardą (tevas.vaikas.vardas) ir pavardę (tevas.vaikas.pavarde).
+
+Žemiau yra nuorodos į flask metodus, skirtus tėvo įrašo ištrynimui ir redagavimui, taip pat – naujo tėvo įvedimui.
 
 ```jinja
 {% extends "base.html" %}
