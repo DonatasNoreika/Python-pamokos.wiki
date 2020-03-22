@@ -144,7 +144,7 @@ class Vaikas(db.Model):
 
 ## Formos python failas:
 
-Tam, kad tėvo formoje galėtume turėti pasirenkamą vaikų lauką, turime panaudoti QuerySelectMultipleField lauką (panašus, kaip Many2one atveju naudojamas QuerySelectField). Atkreipkite dėmesį, kad jį reikia importuoti iš wtforms_sqlalchemy.fields, o ne wtforms. Štai ką reiškia šio lauko argumentai:
+Viskas praktiškai taip pat, kaip ir One2many atveju. Tam, kad tėvo formoje galėtume turėti pasirenkamą vaikų lauką, turime panaudoti QuerySelectMultipleField lauką. Atkreipkite dėmesį, kad jį reikia importuoti iš wtforms_sqlalchemy.fields, o ne wtforms. Štai ką reiškia šio lauko argumentai:
 * query_factory nurodome visų vaikų užklausą (app.Vaikas.query.all, priekyje pridėtas app, nes importuotas visas app failas, kad pasiektume vaiko ir tėvo objektus). 
 * get_label nurodoma, kokį vaiko lauką norime matyti, pasirinkdami vaiką tėvo formoje.
 * get_pk nurodome, kad laukas pasiimtų vaiko id, kaip stringą. Tam parašome lambda funkciją (lambda obj: str(obj)). Čia galima naudoti ir paprastą funkciją.
@@ -170,7 +170,7 @@ class VaikasForm(FlaskForm):
 
 ## Formos html failas:
 
-Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedimo formos. Vaikų laukas įvedamas, kaip bet kuris kitas laukas. Jo logika pasiimama iš formos python failo ir vietoje įprasto įvedimo lauko, jis tampa kelių pasirinkimų lauku (kelis variantus formoje galima pasirinkti laikant nuspaustą klaviatūros mygtuką CTRL).
+Viskas praktiškai taip pat, kaip ir One2many atveju. Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedimo formos. Vaikų laukas įvedamas, kaip bet kuris kitas laukas. Jo logika pasiimama iš formos python failo ir vietoje įprasto įvedimo lauko, jis tampa kelių pasirinkimų lauku (kelis variantus formoje galima pasirinkti laikant nuspaustą klaviatūros mygtuką CTRL).
 
 ```jinja
 {% extends "base.html" %}
@@ -198,11 +198,12 @@ Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedi
 
 ## Tėvų atvaizdavimo html kodas:
 
-Kadangi tėvas gali daug vaikų (laukas vaikas), kas tiesiog yra objektai, kiekvieną kartą tikriname, ar šis laukas užpildytas. Jei jis ne tuščias, praiteruojame (prasukame for ciklą) per visus tėvo vaikus (per tėvo lauką vaikai tevas.vaikai) ir atvaizduojame kiekvieno vaiko vardą (vaikas.vardas) ir pavardę (vaikas.pavarde).
+Viskas praktiškai taip pat, kaip ir One2many atveju. Kadangi tėvas gali daug vaikų (laukas vaikas), kas tiesiog yra objektai, kiekvieną kartą tikriname, ar šis laukas užpildytas. Jei jis ne tuščias, praiteruojame (prasukame for ciklą) per visus tėvo vaikus (per tėvo lauką vaikai tevas.vaikai) ir atvaizduojame kiekvieno vaiko vardą (vaikas.vardas) ir pavardę (vaikas.pavarde).
 
 Žemiau yra nuorodos į flask metodus, skirtus tėvo įrašo ištrynimui ir redagavimui, taip pat – naujo tėvo įvedimui.
 
 ```jinja
+
 {% extends "base.html" %}
 
 {% block content %}
