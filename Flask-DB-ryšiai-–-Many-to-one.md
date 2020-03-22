@@ -81,6 +81,33 @@ Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedi
 {% endblock %}
 ```
 
+## Tėvų atvaizdavimo html kodas:
+
+
+```jinja
+{% extends "base.html" %}
+
+{% block content %}
+
+{% if visi_tevai %}
+{% for tevas in visi_tevai %}
+<hr>
+<p>{{tevas.vardas}}</p>
+<p>{{tevas.pavarde}}</p>
+{% if tevas.vaikas %}
+<p>Vaikas:</p>
+<p>{{tevas.vaikas.vardas}} {{tevas.vaikas.pavarde}}</p>
+{% endif %}
+<a href="{{ url_for('delete', id=tevas['id']) }}">Ištrinti</a>
+<a href="{{ url_for('update', id=tevas['id']) }}">Redaguoti</a>
+{% endfor %}
+{% endif %}
+<hr>
+<p><a href="{{ url_for('new_parent')}}">Naujas tėvas</a></p>
+
+{% endblock %}
+```
+
 ## Pilnas kodas:
 
 [flask-tevas-vaikas](https://github.com/DonatasNoreika/flask-tevas-vaikas)
