@@ -1,0 +1,121 @@
+# Many2One ryšio įgyvendinimas su Flask
+
+## Sqlalchemy dalis:
+
+Vienas tėvas gali turėti daug vaikų. Vaikas gali turėti vieną tėvą (atvirkščiai, nei Many2one).
+Šiam ryšiui tėvo klasėje sukuriamas vaikų vaiko objektas (relationship laukas). Iš vaiko pusės sukuriamas tėvo id (foreign key) ir tėvo objektas (relationship laukas).
+
+```python
+class Tevas(db.Model):
+    __tablename__ = "tevas"
+    id = db.Column(db.Integer, primary_key=True)
+    vardas = db.Column("Vardas", db.String)
+    pavarde = db.Column("Pavardė", db.String)
+    vaikai = db.relationship("Vaikas")
+
+
+class Vaikas(db.Model):
+    __tablename__ = "vaikas"
+    id = db.Column(db.Integer, primary_key=True)
+    vardas = db.Column("Vardas", db.String)
+    pavarde = db.Column("Pavardė", db.String)
+    tevas_id = db.Column(db.Integer, db.ForeignKey("tevas.id"))
+    tevas = db.relationship("Tevas")
+```
+
+## Formos python failas:
+
+Tam, kad tėvo formoje galėtume turėti pasirenkamą vaiko lauką, turime panaudoti QuerySelectField lauką. Atkreipkite dėmesį, kad jį reikia importuoti iš wtforms_sqlalchemy.fields, o ne wtforms. Štai ką reiškia šio lauko argumentai:
+* query_factory nurodome funkciją su gražinama vaikų užklausa (Vaikas.query, priekyje pridėtas app, nes importuotas visas app failas, kad pasiektume vaiko ir tėvo objektus). 
+* allow_blank nustatome reikšmę True. Tai reiškia, kad tėvui leidžiama ir nepasirinkti jokio vaiko.
+* get_label nurodoma, kokį vaiko lauką norime matyti, pasirinkdami vaiką tėvo formoje.
+* get_pk nurodome, kad laukas pasiimtų vaiko id, kaip stringą. Tam parašome lambda funkciją (lambda obj: str(obj)). Čia galima naudoti ir paprastą funkciją.
+
+```python
+from flask_wtf import FlaskForm
+from wtforms import StringField, SubmitField
+from wtforms.validators import DataRequired
+from wtforms_sqlalchemy.fields import QuerySelectField
+import app
+
+def vaikas_query():
+    return app.Vaikas.query
+
+class TevasForm(FlaskForm):
+    vardas = StringField('Numeris', [DataRequired()])
+    pavarde = StringField('Pavardė', [DataRequired()])
+    vaikas = QuerySelectField(query_factory=vaikas_query, allow_blank=True, get_label="vardas", get_pk=lambda obj: str(obj))
+    submit = SubmitField('Įvesti')
+
+
+class VaikasForm(FlaskForm):
+    vardas = StringField('Numeris', [DataRequired()])
+    pavarde = StringField('Pavardė', [DataRequired()])
+    submit = SubmitField('Įvesti')
+```
+
+## Formos html failas:
+
+Formos html failas praktiškai nesiskiria nuo įprasto neryšinio objekto įvedimo formos. Vaiko laukas įvedamas, kaip bet kuris kitas laukas. Jo logika pasiimama iš formos python failo ir vietoje įprasto įvedimo lauko, jis tampa pasirinkimų lauku.
+
+```jinja
+{% extends "base.html" %}
+
+{% block content %}
+
+<form method="post" action="#">
+    {{ form.hidden_tag() }}
+    <div class="form-group">
+        {{ form.vardas.label(class="form-control-label") }}
+        {{ form.vardas(class="form-control") }}
+    </div>
+    <div class="form-group">
+        {{ form.pavarde.label(class="form-control-label") }}
+        {{ form.pavarde(class="form-control") }}
+    </div>
+    <div class="form-group">
+        {{ form.vaikas.label(class="form-control-label") }}
+        {{ form.vaikas(class="form-control") }}
+    </div>
+    {{ form.submit }}
+</form>
+{% endblock %}
+```
+
+## Tėvų atvaizdavimo html kodas:
+
+Kadangi tėvas gali turėti vaiką (laukas vaikas), kas tiesiog yra objektas, kiekvieną kartą tikriname, ar šis laukas užpildytas. Jei jis ne tuščias, atvaizduojame tėvui priskirto vaiko vardą (tevas.vaikas.vardas) ir pavardę (tevas.vaikas.pavarde).
+
+Žemiau yra nuorodos į flask metodus, skirtus tėvo įrašo ištrynimui ir redagavimui, taip pat – naujo tėvo įvedimui.
+
+```jinja
+{% extends "base.html" %}
+
+{% block content %}
+
+{% if visi_tevai %}
+{% for tevas in visi_tevai %}
+<hr>
+<p>{{tevas.vardas}}</p>
+<p>{{tevas.pavarde}}</p>
+{% if tevas.vaikas %}
+<p>Vaikas:</p>
+<p>{{tevas.vaikas.vardas}} {{tevas.vaikas.pavarde}}</p>
+{% endif %}
+<a href="{{ url_for('delete', id=tevas['id']) }}">Ištrinti</a>
+<a href="{{ url_for('update', id=tevas['id']) }}">Redaguoti</a>
+{% endfor %}
+{% endif %}
+<hr>
+<p><a href="{{ url_for('new_parent')}}">Naujas tėvas</a></p>
+
+{% endblock %}
+```
+
+## Pilnas kodas:
+
+[flask-tevas-vaikas](https://github.com/DonatasNoreika/flask-tevas-vaikas)
+
+# Užduotis
+
+Padaryti sąskaitų programą pagal DB 4 užduotį (objektai: asmenys, bankai, sąskaitos).
