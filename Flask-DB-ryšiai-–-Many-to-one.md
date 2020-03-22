@@ -113,7 +113,7 @@ Kadangi tėvas gali turėti vaiką (laukas vaikas), kas tiesiog yra objektas, ki
 
 ## Flask funkcijos:
 
-Tėvų atvaizdavimo:
+**Tėvų atvaizdavimo:**
 
 ```python
 @app.route("/tevai")
@@ -125,7 +125,7 @@ def parents():
     return render_template("tevai.html", visi_tevai=visi_tevai)
 ```
 
-Tėvų pridėjimo:
+**Tėvų pridėjimo:**
 1. Dekoratoriuje aprašome, kad funkcija naudos ir GET ir POST metodus (duomenų priėjimui iš formos).
 2. Funkcijos pradžioje inicijuojame duomenų bazę (db.create_all()). Tai reikalinga norint sukurti duomenų bazę, kai jos nėra.
 3. Inicijuojamas tėvo formos objektas (forma = forms.TevasForm(), pradžioje rašoma forms, nes failo pradžioje yra importuota forms klasė).
