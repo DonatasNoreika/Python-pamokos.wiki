@@ -154,3 +154,7 @@ def new_parent():
 # Užduotis
 
 Padaryti sąskaitų programą pagal DB 4 užduotį (objektai: asmenys, bankai, sąskaitos).
+
+# Atsakymas
+
+[saskaitos_flask](https://github.com/DonatasNoreika/saskaitos_flask)
