@@ -322,3 +322,8 @@ def new_parent():
 
 [tevai-vaikai-flask](https://github.com/DonatasNoreika/tevai-vaikai-flask)
 
+# Užduotis
+
+* Sukurti Flask programą, kuri leistų išsaugoti studentus, dėstytojus ir paskaitas
+* Kiekvienam dėstytojui leistų priskirti jo paskaitas (one2many ryšys)
+* Kiekvienam studentui leistų priskirti daug paskaitų (many2many ryšys)
