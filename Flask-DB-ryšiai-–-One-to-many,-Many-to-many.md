@@ -327,3 +327,5 @@ def new_parent():
 * Sukurti Flask programą, kuri leistų išsaugoti studentus, dėstytojus ir paskaitas
 * Kiekvienam dėstytojui leistų priskirti jo paskaitas (one2many ryšys)
 * Kiekvienam studentui leistų priskirti daug paskaitų (many2many ryšys)
+
+![Paskaitų programos schema](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskaitu_programos_schema.jpg)
