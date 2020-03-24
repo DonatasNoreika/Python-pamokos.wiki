@@ -155,3 +155,47 @@ if __name__ == '__main__':
     app.run(host='127.0.0.1', port=8000, debug=True)
     db.create_all()
 ```
+
+## Traukiame duomenis iš API su DB
+
+Įrašome užduotį:
+```python
+nauja_uzduotis = {
+    "pavadinimas": "Išplauti indus",
+    "atlikta": False
+}
+
+r = requests.post('http://127.0.0.1:8000/uzduotis', json=nauja_uzduotis)
+print(json.loads(r.text))
+```
+
+Nuskaitome visas užduotis:
+```python
+r = requests.get('http://127.0.0.1:8000/uzduotis')
+print(json.loads(r.text))
+```
+
+Nuskaitome vieną užduotį:
+```python
+r = requests.get('http://127.0.0.1:8000/uzduotis/2')
+print(json.loads(r.text))
+```
+
+Pakeičiame vieną užduotį:
+```python
+nauja_uzduotis = {
+    "pavadinimas": "Išplauti grindis",
+    "atlikta": False
+}
+
+r = requests.put('http://127.0.0.1:8000/uzduotis/2', json=nauja_uzduotis)
+print(json.loads(r.text))
+```
+
+Ištriname užduotį:
+```python
+r = requests.delete('http://127.0.0.1:8000/uzduotis/1')
+print(json.loads(r.text))
+```
+
+# Užduotis
