@@ -24,7 +24,7 @@ def keliamieji(metai):
 if __name__ == '__main__':
     app.run()
 ```
-### REST API kūrimo kodas (antras būdas panaudojant flask_restful)
+## REST API kūrimo kodas (antras būdas panaudojant flask_restful)
 
 ```python
 from flask import Flask, request
@@ -55,7 +55,7 @@ api.add_resource(Keliamieji, '/keliamieji/<int:metai>')
 if __name__ == '__main__':
     app.run(debug=True)
 ```
-### Sukurto REST API panaudojimo kodas
+## Sukurto REST API panaudojimo kodas
 
 ```python
 import requests
@@ -78,3 +78,6 @@ print(dictionary2['result'])
 
 # NE Keliamieji
 ```
+
+## REST API su duomenų baze kūrimas
+
