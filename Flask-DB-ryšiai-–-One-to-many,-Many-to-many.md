@@ -329,3 +329,6 @@ def new_parent():
 * Kiekvienam studentui leistų priskirti daug paskaitų (many2many ryšys)
 
 ![Paskaitų programos schema](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskaitu_programos_schema.jpg)
+
+# Atsakymas
+[Paskaitų programa](https://github.com/DonatasNoreika/studentai_destytojai_paskaitos_flask)
