@@ -1,6 +1,6 @@
 Sukurti programą, kuri:
 * Leistų vartotojui spręsti testus: pateiktų tam tikrą kiekį klausimų su neribotu kiekiu atsakymų, leistų pažymėti kelis teisingus atsakymus.
-* Saugotų kiekvieną vartotojo sprendimą (kiekvieno atsakymo pasirinkimą) ir rezultatą (teisingai atsakytų klausimų procentą). Vartotojas galėtų juos peržiūrėti.
+* Saugotų kiekvieną vartotojo sprendimą (geriausia – iki kiekvieno atsakymo pasirinkimo) ir rezultatą (teisingai atsakytų klausimų procentą). Vartotojas galėtų juos peržiūrėti.
 * Saugotų daugelio vartotojų duomenis. Pradedant testą būtų pasirinkimas, kuris vartotojas spręs testą.
 * Leistų įvesti naujus testus, klausimus ir atsakymus.
 * Po atlikto testo rodytų geriausiai atliktų testų TOPą su rezultatais.
