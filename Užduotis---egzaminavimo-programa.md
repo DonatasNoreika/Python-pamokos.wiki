@@ -1,9 +1,10 @@
 Sukurti programą, kuri:
 * Leistų vartotojui spręsti testus: pateiktų tam tikrą kiekį klausimų su neribotu kiekiu atsakymų, leistų pažymėti kelis teisingus atsakymus.
-* Saugotų visus vartotojo sprendimus (kiekvieno atsakymo pasirinkimą) ir rezultatus. Vartotojas galėtų juos peržiūrėti.
-* Programa saugotų daugelio vartotojų duomenis.
-* Programa leistų įvesti naujus testus, klausimus ir atsakymus.
+* Saugotų kiekvieną vartotojo sprendimą (kiekvieno atsakymo pasirinkimą) ir rezultatą (teisingai atsakytų klausimų procentą). Vartotojas galėtų juos peržiūrėti.
+* Saugotų daugelio vartotojų duomenis. Pradedant testą būtų pasirinkimas, kuris vartotojas spręs testą.
+* Leistų įvesti naujus testus, klausimus ir atsakymus.
+* Po atlikto testo rodytų geriausiai atliktų testų TOPą su rezultatais.
 
 ## Pasiūlymai, reikalavimai:
-* Programos kūrimą pradėti nuo duomenų bazės projektavimo (pvz. su SQL Power Architect programa)
+* Programos kūrimą pradėti nuo duomenų bazės projektavimo (pvz. su "SQL Power Architect" programa)
 * Naudoti Flask, SQLAlchemy, flask_wtf formas
