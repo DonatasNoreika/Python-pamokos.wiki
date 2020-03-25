@@ -206,4 +206,5 @@ Sukurti Flask API programą, kuri:
 * Per API leistų peržiūrėti vieną konkrečią prekę
 * Per API leistų pakoreguoti prekę
 * Per API leistų ištrinti prekę
-* Paleisti sukurta Flask API programą, sukurti naują Python failą (galbūt kitame projekte) ir jame, per requests išbandyti visas sukurto API funkcijas (pridėti prekes, jas peržiūrėti, paredaguoti, ištrinti ir t.t.).
+* Paleisti sukurta Flask API programą
+* Sukurti naują Python failą (galbūt kitame projekte) ir jame, per requests išbandyti visas sukurto API funkcijas (pridėti prekes, jas peržiūrėti, paredaguoti, ištrinti ir t.t.).
