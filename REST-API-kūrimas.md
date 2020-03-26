@@ -207,4 +207,10 @@ Sukurti Flask API programą, kuri:
 * Per API leistų pakoreguoti prekę
 * Per API leistų ištrinti prekę
 * Paleisti sukurta Flask API programą
-* Sukurti naują Python failą (galbūt kitame projekte) ir jame, per requests išbandyti visas sukurto API funkcijas (pridėti prekes, jas peržiūrėti, paredaguoti, ištrinti ir t.t.).
+* Sukurti kitą Python programą (API klientą), kuris jungtųsi prie anksčiau sukurti prekių API ir leistų per naršyklę pridėti prekes, jas peržiūrėti, paredaguoti, ištrinti ir t.t. Pati kliento programa neturi saugoti jokių duomenų (DB nereikalinga).
+
+# Atsakymas
+
+[Prekių API (serverio programa)](https://github.com/DonatasNoreika/api_kurimas_atlikta_uzduotis)
+
+[Prekių API kliento programa](https://github.com/DonatasNoreika/api_kliento_programa_uzduotis)
