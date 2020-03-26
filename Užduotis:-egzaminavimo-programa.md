@@ -8,3 +8,5 @@ Sukurti programą, kuri:
 ## Pasiūlymai, reikalavimai:
 * Programos kūrimą pradėti nuo duomenų bazės projektavimo (pvz. su "SQL Power Architect" programa)
 * Naudoti Flask, SQLAlchemy, flask_wtf formas
+
+[Minimalios programos pavyzdys](https://github.com/DonatasNoreika/flask_testai_0_1)
