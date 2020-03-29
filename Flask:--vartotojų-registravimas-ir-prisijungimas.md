@@ -282,3 +282,52 @@ Paaiškinimai:
     </div>
 {% endblock content %}
 ```
+
+## Atsijungimo funkcija
+```python
+@app.route("/atsijungti")
+def atsijungti():
+    logout_user()
+    return redirect(url_for('index'))
+```
+Viskas paprasta: logout_user() tiesiog atjungia prisijungusį vartotoją (current_user nuo šio yra None)
+
+## Sutvarkome pagrindinį meniu:
+```jinja
+<!-- Navigation -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary static-top">
+    <div class="container">
+        <a class="navbar-brand" href="/">Vartotojai</a>
+        <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarResponsive"
+                aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <ul class="navbar-nav ml-auto">
+                <li class="nav-item">
+                    <a class="nav-link" href="/">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" >|</a>
+                </li>
+                {% if current_user.is_authenticated %}
+                <li class="nav-item">
+                    <a class="nav-link" href="/irasai">Įrašai</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/atsijungti">Atsijungti</a>
+                </li>
+                {% else %}
+                <li class="nav-item">
+                    <a class="nav-link" href="/registruotis">Registruotis</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="/prisijungti">Prisijungti</a>
+                </li>
+                {% endif %}
+            </ul>
+        </div>
+    </div>
+</nav>
+```
+* Padarome, kad meniu Įrašai ir Atsijungti būtų matomi tik vartotojui prisijungus, o Registruotis ir Prisijungti – tik atsijungus.
