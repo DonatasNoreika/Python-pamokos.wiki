@@ -124,3 +124,8 @@ def registruotis():
         return redirect(url_for('index'))
     return render_template('registruotis.html', title='Register', form=form)
 ```
+Paaiškinimai:
+* Pradžioje importuojamas flask_bcrypt ir sukuriamas bcrypt objektas, kurio dėka vartotojo slaptažodį išsaugosime duomenų bazėje koduotą.
+* if current_user.is_authenticated reiškia, kad jei vartotojas jau prisijungęs, vartotojas metamas į kitą puslapį.
+* Eilutėje koduotas_slaptazodis sukuriamas užkoduotas slaptažodis, kuris vėliau išsaugomas duomenų bazėje kartu su kitais vartotojo duomenimis.
+* flash išmeta žinutę apie pavykusią registraciją
