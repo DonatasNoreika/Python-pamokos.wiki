@@ -331,3 +331,24 @@ Viskas paprasta: logout_user() tiesiog atjungia prisijungusį vartotoją (curren
 </nav>
 ```
 * Padarome, kad meniu Įrašai ir Atsijungti būtų matomi tik vartotojui prisijungus, o Registruotis ir Prisijungti – tik atsijungus.
+
+## Sukuriame vartotojo įrašų atvaizdavimo funkciją
+```python
+@app.route("/irasai")
+@login_required
+def irasai():
+    return render_template('irasai.html', title='Įrašai')
+```
+Ji tiesiog nukelia į irasai.html puslapį. Atkreipkite dėmesį, kad ant funkcijos uždėtas dekoratorius @login_required, todėl puslapis bus atvaizduojamas tik prisijungus vartotojui.
+
+## Įrašų puslapio html:
+
+```html
+{% extends "base.html" %}
+{% block content %}
+
+<h1>Čia yra vartotojo {{ current_user.vardas}} įrašai</h1>
+
+{% endblock %}
+```
+Atvaizduojame puslapį, kuris gali būti rodomas tik vartotojui prisijungus. Jame, per current_user, galime pasiekti būtent prisijungusio vartotojo duomenis.
