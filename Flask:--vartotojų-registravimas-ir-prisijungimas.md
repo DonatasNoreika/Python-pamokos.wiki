@@ -101,3 +101,26 @@ Paaiškinimai:
 * patvirtintas_slaptazodis turi validatorių EqualTo, kuris validuoja tik tada, kad šis laukas sutampa su slaptažodžio lauku.
 * Po registracijos yra du papildomi metodai, kurie yra meta klaidas, jei įvedami vardai ir el. paštai jau yra duomenų bazėje.
 * Prisijungimo formoje yra Boolean tipo laukas prisiminti, kuris vėliau perduos, ar prisijungtą vartotoją reikės prisiminti kompiuteryje.
+
+## Kuriame registracijos funkciją
+
+```python
+from flask_bcrypt import Bcrypt
+
+bcrypt = Bcrypt(app)
+
+@app.route("/registruotis", methods=['GET', 'POST'])
+def registruotis():
+    db.create_all()
+    if current_user.is_authenticated:
+        return redirect(url_for('index'))
+    form = forms.RegistracijosForma()
+    if form.validate_on_submit():
+        koduotas_slaptazodis = bcrypt.generate_password_hash(form.slaptazodis.data).decode('utf-8')
+        vartotojas = Vartotojas(vardas=form.vardas.data, el_pastas=form.el_pastas.data, slaptazodis=koduotas_slaptazodis)
+        db.session.add(vartotojas)
+        db.session.commit()
+        flash('Sėkmingai prisiregistravote! Galite prisijungti', 'success')
+        return redirect(url_for('index'))
+    return render_template('registruotis.html', title='Register', form=form)
+```
