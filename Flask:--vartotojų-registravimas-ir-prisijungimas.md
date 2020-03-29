@@ -205,3 +205,5 @@ Paaiškinimai:
     </div>
 {% endblock content %}
 ```
+Panašu į tai, ką jau darėme anksčiau. Atvaizduojami visi formos laukai ir jų pavadinimai. Taip pat validatorių išmestos žinutės.
+
