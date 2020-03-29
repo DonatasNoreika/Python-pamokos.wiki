@@ -229,3 +229,56 @@ Paaiškinimai:
 * bcrypt.check_password_hash tikrinta, ar formoje įrašytas slaptažodis atitinka duomenų bazėje įrašytą hash kodą.
 * Jei taip, kviečia login_user funkciją, kuri aktyvuoja prisijungusį vartotoją (jis tampa current_user, kurį galima visada pasiekti). Funkcijai taip pat paduodamas remember= argumentas iš formos (jei formoje varnelė pažymėta, vartotojas liks prisijungęs ir uždarius interneto naršyklę).
 * return redirect(next_page) if next_page else redirect(url_for('index')) nukreipia į puslapį, į kurį einant reikėjo prisijungimo arba į index.
+
+## Prisijungimo html
+```html
+{% extends "base.html" %}
+{% block content %}
+    <div class="content-section">
+        <form method="POST" action="">
+            {{ form.hidden_tag() }}
+            <fieldset class="form-group">
+                <legend class="border-bottom mb-4">Prisijunkite</legend>
+                <div class="form-group">
+                    {{ form.el_pastas.label(class="form-control-label") }}
+                    {% if form.el_pastas.errors %}
+                        {{ form.el_pastas(class="form-control form-control-lg is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.el_pastas.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.el_pastas(class="form-control form-control-lg") }}
+                    {% endif %}
+                </div>
+                <div class="form-group">
+                    {{ form.slaptazodis.label(class="form-control-label") }}
+                    {% if form.slaptazodis.errors %}
+                        {{ form.slaptazodis(class="form-control form-control-lg is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.slaptazodis.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.slaptazodis(class="form-control form-control-lg") }}
+                    {% endif %}
+                </div>
+                <div class="form-check">
+                    {{ form.prisiminti(class="form-check-input") }}
+                    {{ form.prisiminti.label(class="form-check-label") }}
+                </div>
+            </fieldset>
+            <div class="form-group">
+                {{ form.submit(class="btn btn-outline-info") }}
+            </div>
+        </form>
+    </div>
+    <div class="border-top pt-3">
+        <small class="text-muted">
+<!--            Already Have An Account? <a class="ml-2" href="{{ url_for('index') }}">Sign In</a>-->
+        </small>
+    </div>
+{% endblock content %}
+```
