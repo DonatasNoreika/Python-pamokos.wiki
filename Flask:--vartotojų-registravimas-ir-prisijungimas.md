@@ -207,3 +207,25 @@ Paaiškinimai:
 ```
 Panašu į tai, ką jau darėme anksčiau. Atvaizduojami visi formos laukai ir jų pavadinimai. Taip pat validatorių išmestos žinutės.
 
+## Kuriame prisijungimo funkciją
+
+```python
+@app.route("/prisijungti", methods=['GET', 'POST'])
+def prisijungti():
+    if current_user.is_authenticated:
+        return redirect(url_for('index'))
+    form = forms.PrisijungimoForma()
+    if form.validate_on_submit():
+        user = Vartotojas.query.filter_by(el_pastas=form.el_pastas.data).first()
+        if user and bcrypt.check_password_hash(user.slaptazodis, form.slaptazodis.data):
+            login_user(user, remember=form.prisiminti.data)
+            next_page = request.args.get('next')
+            return redirect(next_page) if next_page else redirect(url_for('index'))
+        else:
+            flash('Prisijungti nepavyko. Patikrinkite el. paštą ir slaptažodį', 'danger')
+    return render_template('prisijungti.html', title='Prisijungti', form=form)
+```
+Paaiškinimai:
+* bcrypt.check_password_hash tikrinta, ar formoje įrašytas slaptažodis atitinka duomenų bazėje įrašytą hash kodą.
+* Jei taip, kviečia login_user funkciją, kuri aktyvuoja prisijungusį vartotoją (jis tampa current_user, kurį galima visada pasiekti). Funkcijai taip pat paduodamas remember= argumentas iš formos (jei formoje varnelė pažymėta, vartotojas liks prisijungęs ir uždarius interneto naršyklę).
+* return redirect(next_page) if next_page else redirect(url_for('index')) nukreipia į puslapį, į kurį einant reikėjo prisijungimo arba į index.
