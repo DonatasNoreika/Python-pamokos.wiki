@@ -96,3 +96,8 @@ class PrisijungimoForma(FlaskForm):
     prisiminti = BooleanField("Prisiminti mane")
     submit = SubmitField('Prisijungti')
 ```
+Paaiškinimai:
+* Slaptažodis saugomas specialiame PasswordField lauke, kad įvedant jis būtų paslėpiamas.
+* patvirtintas_slaptazodis turi validatorių EqualTo, kuris validuoja tik tada, kad šis laukas sutampa su slaptažodžio lauku.
+* Po registracijos yra du papildomi metodai, kurie yra meta klaidas, jei įvedami vardai ir el. paštai jau yra duomenų bazėje.
+* Prisijungimo formoje yra Boolean tipo laukas prisiminti, kuris vėliau perduos, ar prisijungtą vartotoją reikės prisiminti kompiuteryje.
