@@ -55,3 +55,10 @@ class Vartotojas(db.Model, UserMixin):
 ```
 Nuo įprastos ji skiriasi tuo, kad papildomai paveldi importuotą UserMixin klasę.
 
+## Sukuriame papildomą metodą:
+Kuriuo login_manageris pasiims iš duomenų bazės vartotojo objektą:
+```python
+@login_manager.user_loader
+def load_user(vartotojo_id):
+    return Vartotojas.query.get(int(vartotojo_id))
+```
