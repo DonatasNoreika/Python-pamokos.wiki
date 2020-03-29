@@ -65,7 +65,7 @@ def load_user(vartotojo_id):
 
 ## Sukuriame formas:
 
-```pyhthon
+```python
 from flask_wtf import FlaskForm
 from wtforms import SubmitField, BooleanField, StringField, PasswordField
 from wtforms.validators import DataRequired, ValidationError, EqualTo
