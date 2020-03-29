@@ -352,3 +352,6 @@ Ji tiesiog nukelia į irasai.html puslapį. Atkreipkite dėmesį, kad ant funkci
 {% endblock %}
 ```
 Atvaizduojame puslapį, kuris gali būti rodomas tik vartotojui prisijungus. Jame, per current_user, galime pasiekti būtent prisijungusio vartotojo duomenis.
+
+# Užduotis
+Perdaryti nesudėtingą biudžeto programą taip, kad būtų joje būtų atvaizduojami konkretaus vartotojo biudžeto įrašai ir jie būtų matomi tik jam prisijungus.
