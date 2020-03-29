@@ -27,3 +27,31 @@ Tuomet galime aktyvuoti pranešimo žinutes kode, pavyzdžiui:
 flash('Sėkmingai prisiregistravote! Galite prisijungti', 'success')
 ```
 Tam kviečiama flash funkcija ir į argumentus paduodamas žinutės tekstas (pirmas argumentas) ir kategorija.
+
+# Kaip sukurti vartotojų registracijos formą
+
+## Inicijuojame login_manager objektą
+Jis nuolatos saugos prisijungusį vartotoją ir leis juo operuoti:
+
+```python
+from flask_login import LoginManager, UserMixin, current_user, logout_user, login_user, login_required
+
+login_manager = LoginManager(app)
+login_manager.login_view = 'registruotis'
+login_manager.login_message_category = 'info'
+```
+Viršuje iš flask_login modulio importuojame visus reikiamus objektus ir funkcijas
+
+Toliau: pirma eilutė inicijuoja patį objektą, antra - nurodo html puslapį, kuris bus naudojamas vartotojo įvedimui, trečia - nurodo, kad login_manageris gražintų info žinutes (kurias vėliau atvaizduosime puslapyje):
+
+## Sukuriame vartotojo sqlalchemy klasę:
+```python
+class Vartotojas(db.Model, UserMixin):
+    __tablename__ = "vartotojas"
+    id = db.Column(db.Integer, primary_key=True)
+    vardas = db.Column("Vardas", db.String(20), unique=True, nullable=False)
+    el_pastas = db.Column("El. pašto adresas", db.String(120), unique=True, nullable=False)
+    slaptazodis = db.Column("Slaptažodis", db.String(60), unique=True, nullable=False)
+```
+Nuo įprastos ji skiriasi tuo, kad papildomai paveldi importuotą UserMixin klasę.
+
