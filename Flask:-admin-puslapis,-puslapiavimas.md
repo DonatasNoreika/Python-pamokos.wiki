@@ -17,4 +17,56 @@ Paaiškinimai:
 * Inicijuojame Admin objektą ir priskiriame app.
 * Administratoriui priskiriame norimus administruoti sqlalchemy objektus. Pirmu atveju daromas paprastas priskyrimas, antru – priskirta paveldėtas ManoModelView objektas ir jame perrašomas is_accesisible metodas taip, kad puslapis būtų rodomas tik tuo atveju, kai vartotojas prisijungęs ir jo el. pašto adresas yra el@pastas.lt (jį galima pakeisti).
 
-## Įrašų puslapiavimas svetainėje
+# Įrašų puslapiavimas svetainėje
+
+## Pakoreguojame įrašų atvaizdavima Flask punkcijoje:
+```python
+@app.route("/irasai")
+@login_required
+def records():
+    db.create_all()
+    page = request.args.get('page', 1, type=int)
+    visi_irasai = Irasas.query.filter_by(vartotojas_id=current_user.id).order_by(Irasas.data.desc()).paginate(page=page, per_page=5)
+    return render_template("irasai.html", visi_irasai=visi_irasai, datetime=datetime)
+```
+Paaiškinimai:
+* page = pasiima http iš užklausos page objektą, defaultu nustato 1 ir nurodo integer tipą (type=int)
+* visi įrašai užklausoje kviečiame .paginate() funkciją ir jai paduodame prieš tai gautą page objektą bei kiek įrašų norėsime matyti viename puslapyje.
+
+## Pakeičiame susijusį html puslapį:
+```python
+{% extends "base.html" %}
+
+{% block content %}
+
+{% if visi_irasai %}
+{% for irasas in visi_irasai.items %}
+<hr>
+{% if irasas.pajamos %}
+<p>Pajamos: {{irasas.suma}}</p>
+<p>Data: {{ datetime.strftime(irasas.data, "%Y-%m-%d %H:%M:%S")}}</p>
+{% else %}
+<p>Išlaidos: {{irasas.suma}}</p>
+<p>Data: {{irasas.data}}</p>
+{% endif %}
+<a href="{{ url_for('delete', id=irasas['id']) }}">Ištrinti</a>
+<a href="{{ url_for('update', id=irasas['id']) }}">Redaguoti</a>
+{% endfor %}
+<hr>
+{% for page_num in visi_irasai.iter_pages(left_edge=1, right_edge=1, left_current=1, right_current=2) %}
+  {% if page_num %}
+    {% if visi_irasai.page == page_num %}
+      <a class="btn btn-info mb-4" href="{{ url_for('records', page=page_num) }}">{{ page_num }}</a>
+    {% else %}
+      <a class="btn btn-outline-info mb-4" href="{{ url_for('records', page=page_num) }}">{{ page_num }}</a>
+    {% endif %}
+  {% else %}
+    ...
+  {% endif %}
+{% endfor %}
+{% endif %}
+
+<p><a href="{{ url_for('new_record')}}">Naujas įrašas</a></p>
+
+{% endblock %}
+```
