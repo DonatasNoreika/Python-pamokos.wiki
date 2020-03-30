@@ -167,3 +167,9 @@ Paaiškinimai:
 * Po visų įrašų for ciklo, įdedame papildomą for ciklą per įrašus. Iškviečiame funkciją .iter_pages() ir jai nurodome, kiek puslapių mygtukų norėsime kairėje, dešinėje, prieš ir už aktyvaus puslapio.
 * Pirmas {% if page_num %} prafiltruoja tik aktyvius puslapius, nes sąraše visi_irasai.iter_pages() lieka ir None objektų.
 * Antras {% if visi_irasai.page == page_num %} atfiltruoja aktyvaus puslapio rodinį: jam pritaikytas kitoks stilius (spalva), nei neaktyviems puslapiams, kurių rodinys atvaizduojamas {% else %} skiltyje.
+
+# Užduotis
+Į biudžeto programą įdėti šioje paskaitoje aptartas funkcijas: paskyros redagavimą, admin puslapį, biudžeto įrašus puslapiuoti.
+
+# Atsakymas
+
