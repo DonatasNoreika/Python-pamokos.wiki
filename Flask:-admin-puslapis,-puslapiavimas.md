@@ -32,6 +32,8 @@ def records():
 Paaiškinimai:
 * page = pasiima http iš užklausos page objektą, defaultu nustato 1 ir nurodo integer tipą (type=int)
 * visi įrašai užklausoje kviečiame .paginate() funkciją ir jai paduodame prieš tai gautą page objektą bei kiek įrašų norėsime matyti viename puslapyje.
+* Įrašai taip pat rūšiuojami pagal datą atbulai, kad naujausi būtų matomi pirmajame puslapyje.
+* Taip pat filtruojami, kad būtų rodomi tik priklausantys prisijungusiam vartotojui.
 
 ## Pakeičiame susijusį html puslapį:
 ```jinja
