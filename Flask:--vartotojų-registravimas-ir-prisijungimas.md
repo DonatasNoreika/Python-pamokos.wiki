@@ -357,3 +357,7 @@ Atvaizduojame puslapį, kuris gali būti rodomas tik vartotojui prisijungus. Jam
 
 # Užduotis
 Perdaryti nesudėtingą biudžeto programą taip, kad būtų joje būtų atvaizduojami konkretaus vartotojo biudžeto įrašai ir jie būtų matomi tik jam prisijungus.
+
+# Atsakymas
+
+[Biudžetas demo su vartotojais](https://github.com/DonatasNoreika/biudzetas_demo_su_vartotojais)
