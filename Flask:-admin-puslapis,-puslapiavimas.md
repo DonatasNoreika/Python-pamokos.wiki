@@ -34,7 +34,7 @@ Paaiškinimai:
 * visi įrašai užklausoje kviečiame .paginate() funkciją ir jai paduodame prieš tai gautą page objektą bei kiek įrašų norėsime matyti viename puslapyje.
 
 ## Pakeičiame susijusį html puslapį:
-```python
+```jinja
 {% extends "base.html" %}
 
 {% block content %}
