@@ -16,3 +16,5 @@ Paaiškinimai:
 * Importuojame Admin ir ModelView objektus iš flask_admin modulio
 * Inicijuojame Admin objektą ir priskiriame app.
 * Administratoriui priskiriame norimus administruoti sqlalchemy objektus. Pirmu atveju daromas paprastas priskyrimas, antru – priskirta paveldėtas ManoModelView objektas ir jame perrašomas is_accesisible metodas taip, kad puslapis būtų rodomas tik tuo atveju, kai vartotojas prisijungęs ir jo el. pašto adresas yra el@pastas.lt (jį galima pakeisti).
+
+## Įrašų puslapiavimas svetainėje
