@@ -78,7 +78,7 @@ Panašiai, kaip ir registracijos formoje, tik vardo ir el. pašto tikrinimo meto
 </div>
 {% endblock content %}
 ```
-Panašus puslapis, kaip ir registracijos formoje, bet paliktas tik vardo ir el. pašto redagavimas.
+Panašus puslapis, kaip ir registracijos formoje, bet paliktas tik vardo ir el. pašto redagavimas. Taip pat įdėtas nuotraukos redagavimas ir atvaizdavimas (žr. img). Atkreipkite dėmesį, kad į formos žymą įdėtas parametras enctype="multipart/form-data", kad galėtume pridėti ir failą.
 
 ## Pakeičiame paskyros Flask funkciją:
 ```python
@@ -102,6 +102,10 @@ def paskyra():
     nuotrauka = url_for('static', filename='profilio_nuotraukos/' + current_user.nuotrauka)
     return render_template('paskyra.html', title='Account', form=form, nuotrauka=nuotrauka)
 ```
+Paaiškinimai:
+* Atkeipkite dėmesį, kad atnaujinant duomenis, vartotojas ne ieškomas duomenų bazėje, o tiesiog pakeičiami prisijungto vartotojo (current_user) duomenys ir padaromas db.session.commit(). To užtenka norint atnaujinti vartotojo duomenis.
+* elif skiltyje formai prisikiriamas vartotojo vardas ir el. paštas, kad redaguojamoje formoje šie laukai jau būtų užpildyti, beliktų juos pakeisti redaguojant.
+* Jei formoje prisegama nuotrauka, ji pasiimama (jos pavadinimas), priskiriama prisijungusiam vartotojui. Tuomet prieš return nuotrauka pasiimama iš static katalogo ir paduodama atgal į formą.
 
 ## Pridėdame nuotraukos išsaugojimo funkciją:
 ```python
@@ -122,8 +126,14 @@ def save_picture(form_picture):
     return picture_fn
 ```
 Paaiškinimai:
-* Atkeipkite dėmesį, kad atnaujinant duomenis, vartotojas ne ieškomas duomenų bazėje, o tiesiog pakeičiami prisijungto vartotojo (current_user) duomenys ir padaromas db.session.commit(). To užtenka norint atnaujinti vartotojo duomenis.
-* elif skiltyje formai prisikiriamas vartotojo vardas ir el. paštas, kad redaguojamoje formoje šie laukai jau būtų užpildyti, beliktų juos pakeisti redaguojant.
+* Ši funkcija pasiima nuotrauką (iš formos), išsaugo ją 'static/profilio_nuotraukos' kataloge ir gražina nuotraukos pavadinimą, kuris vėliau išsaugomas vartotojo DB lentelėje.
+* random_hex sugeneruojamas atsitiktinis 8 simboliu stringas.
+* Kitoje eilutėje pasiimamas formoje išsaugoto failo plėtinys.
+* Vėliau prie sugeneruoto stringo prijungiamas plėtinys.
+* Nustatomas picture_path - pilnas kelias iki paveikslėlio
+* Kitose keturiose eilutėse nustatomas miniatiūros dydis, per Pillow atidaroma nuotrauka, pamažinama nustatytu dydžiu ir išsaugoma prieš tai sugeneruotu pavadinimu.
+* Funkcija gražina tą sugeneruotą pavadinimą.
+
 
 # Kaip į svetainę įdėti automatinį admin puslapį
 
