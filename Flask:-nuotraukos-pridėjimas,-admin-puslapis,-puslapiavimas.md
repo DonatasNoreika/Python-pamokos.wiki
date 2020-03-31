@@ -1,8 +1,8 @@
 # Kaip pridėti nuotrauką (paskyros redagavimas)
 
-Papildome sqlalchemy klasę:
+## Papildome sqlalchemy klasę:
 
-## ```python
+```python
 class Vartotojas(db.Model, UserMixin):
     __tablename__ = "vartotojas"
     id = db.Column(db.Integer, primary_key=True)
