@@ -102,7 +102,7 @@ def paskyra():
     return render_template('paskyra.html', title='Account', form=form, nuotrauka=nuotrauka)
 ```
 
-## Pridėdami nuotraukos išsaugojimo funkciją:
+## Pridėdame nuotraukos išsaugojimo funkciją:
 ```python
 import secrets
 from PIL import Image
