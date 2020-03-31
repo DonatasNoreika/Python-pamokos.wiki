@@ -2,26 +2,27 @@
 
 ## Pridedame paskyros redagavimo formą:
 ```python
-@app.route("/paskyra", methods=['GET', 'POST'])
-@login_required
-def paskyra():
-    form = forms.PaskyrosAtnaujinimoForma()
-    if form.validate_on_submit():
-        if form.nuotrauka.data:
-            nuotrauka = save_picture(form.nuotrauka.data)
-            current_user.nuotrauka = nuotrauka
-        current_user.vardas = form.vardas.data
-        current_user.el_pastas = form.el_pastas.data
-        db.session.commit()
-        flash('Tavo paskyra atnaujinta!', 'success')
-        return redirect(url_for('paskyra'))
-    elif request.method == 'GET':
-        form.vardas.data = current_user.vardas
-        form.el_pastas.data = current_user.el_pastas
-    nuotrauka = url_for('static', filename='profilio_nuotraukos/' + current_user.nuotrauka)
-    return render_template('paskyra.html', title='Account', form=form, nuotrauka=nuotrauka)
+from flask_wtf.file import FileField, FileAllowed
+
+class PaskyrosAtnaujinimoForma(FlaskForm):
+    vardas = StringField('Vardas', [DataRequired()])
+    el_pastas = StringField('El. paštas', [DataRequired()])
+    nuotrauka = FileField('Atnaujinti profilio nuotrauką', validators=[FileAllowed(['jpg', 'png'])])
+    submit = SubmitField('Atnaujinti')
+
+    def tikrinti_varda(self, vardas):
+        if vardas.data != app.current_user.vardas:
+            vartotojas = app.Vartotojas.query.filter_by(vardas=vardas.data).first()
+            if vartotojas:
+                raise ValidationError('Šis vardas panaudotas. Pasirinkite kitą.')
+
+    def tikrinti_pasta(self, el_pastas):
+        if el_pastas.data != app.current_user.el_pastas:
+            vartotojas = app.Vartotojas.query.filter_by(el_pastas=el_pastas.data).first()
+            if vartotojas:
+                raise ValidationError('Šis el. pašto adresas panaudotas. Pasirinkite kitą.')
 ```
-Iš esmės viskas, kaip ir registracijos formoje, tik vardo ir el. pašto tikrinimo metodai papildomai patikrina, ar įvestas vardas ar el. paštas nesutampa su prisijungtu vartotoju ir tik tada atlieka patikrinimus.
+Panašiai, kaip ir registracijos formoje, tik vardo ir el. pašto tikrinimo metodai papildomai patikrina, ar įvestas vardas ar el. paštas nesutampa su prisijungtu vartotoju ir tik tada atlieka patikrinimus. Taip pat pridėtas FileField tipo nuotrauka laukas su FileAllowed validatoriumi. Juos reikia suimportuoti iš flask_wtf.file.
 
 ## Pakeičiame paskyros atvaizdavimo puslapį:
 ```python
