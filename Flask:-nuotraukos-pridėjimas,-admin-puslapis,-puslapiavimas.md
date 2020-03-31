@@ -216,7 +216,8 @@ Paaiškinimai:
 * Antras {% if visi_irasai.page == page_num %} atfiltruoja aktyvaus puslapio rodinį: jam pritaikytas kitoks stilius (spalva), nei neaktyviems puslapiams, kurių rodinys atvaizduojamas {% else %} skiltyje.
 
 # Užduotis
-Į biudžeto programą įdėti šioje paskaitoje aptartas funkcijas: paskyros redagavimą, admin puslapį, biudžeto įrašus puslapiuoti.
+Į biudžeto programą įdėti šioje paskaitoje aptartas funkcijas: paskyros redagavimą su nuotraukos pridėjimu, admin puslapį, biudžeto įrašų puslapiavimą.
 
 # Atsakymas
 
+[Biudžeto programa su nuotraukomis, admin ir puslapiavimu](https://github.com/DonatasNoreika/vartotojai_demo_su_admin)
