@@ -1,5 +1,17 @@
 # Kaip pridėti nuotrauką (paskyros redagavimas)
 
+Papildome sqlalchemy klasę:
+
+## ```python
+class Vartotojas(db.Model, UserMixin):
+    __tablename__ = "vartotojas"
+    id = db.Column(db.Integer, primary_key=True)
+    vardas = db.Column("Vardas", db.String(20), unique=True, nullable=False)
+    el_pastas = db.Column("El. pašto adresas", db.String(120), unique=True, nullable=False)
+    nuotrauka = db.Column(db.String(20), nullable=False, default='default.jpg')
+    slaptazodis = db.Column("Slaptažodis", db.String(60), unique=True, nullable=False)
+```
+
 ## Pridedame paskyros redagavimo formą:
 ```python
 from flask_wtf.file import FileField, FileAllowed
