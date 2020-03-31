@@ -1,23 +1,25 @@
-# Kaip padaryti paskyros redagavimo puslapį
+# Kaip pridėti nuotrauką (paskyros redagavimas)
 
 ## Pridedame paskyros redagavimo formą:
 ```python
-class PaskyrosAtnaujinimoForma(FlaskForm):
-    vardas = StringField('Vardas', [DataRequired()])
-    el_pastas = StringField('El. paštas', [DataRequired()])
-    submit = SubmitField('Atnaujinti')
-
-    def tikrinti_varda(self, vardas):
-        if vardas.data != app.current_user.vardas:
-            vartotojas = app.Vartotojas.query.filter_by(vardas=vardas.data).first()
-            if vartotojas:
-                raise ValidationError('Šis vardas panaudotas. Pasirinkite kitą.')
-
-    def tikrinti_pasta(self, el_pastas):
-        if el_pastas.data != app.current_user.el_pastas:
-            vartotojas = app.Vartotojas.query.filter_by(el_pastas=el_pastas.data).first()
-            if vartotojas:
-                raise ValidationError('Šis el. pašto adresas panaudotas. Pasirinkite kitą.')
+@app.route("/paskyra", methods=['GET', 'POST'])
+@login_required
+def paskyra():
+    form = forms.PaskyrosAtnaujinimoForma()
+    if form.validate_on_submit():
+        if form.nuotrauka.data:
+            nuotrauka = save_picture(form.nuotrauka.data)
+            current_user.nuotrauka = nuotrauka
+        current_user.vardas = form.vardas.data
+        current_user.el_pastas = form.el_pastas.data
+        db.session.commit()
+        flash('Tavo paskyra atnaujinta!', 'success')
+        return redirect(url_for('paskyra'))
+    elif request.method == 'GET':
+        form.vardas.data = current_user.vardas
+        form.el_pastas.data = current_user.el_pastas
+    nuotrauka = url_for('static', filename='profilio_nuotraukos/' + current_user.nuotrauka)
+    return render_template('paskyra.html', title='Account', form=form, nuotrauka=nuotrauka)
 ```
 Iš esmės viskas, kaip ir registracijos formoje, tik vardo ir el. pašto tikrinimo metodai papildomai patikrina, ar įvestas vardas ar el. paštas nesutampa su prisijungtu vartotoju ir tik tada atlieka patikrinimus.
 
@@ -30,6 +32,7 @@ Iš esmės viskas, kaip ir registracijos formoje, tik vardo ir el. pašto tikrin
         {{ form.hidden_tag() }}
         <fieldset class="form-group">
             <legend class="border-bottom mb-4">Paskyros informacija</legend>
+            <img class="rounded-circle account-img" src="{{ nuotrauka }}">
             <div class="form-group">
                 {{ form.vardas.label(class="form-control-label") }}
 
@@ -57,6 +60,15 @@ Iš esmės viskas, kaip ir registracijos formoje, tik vardo ir el. pašto tikrin
                 {{ form.el_pastas(class="form-control form-control-lg") }}
                 {% endif %}
             </div>
+            <div class="form-group">
+                {{ form.nuotrauka.label() }}
+                {{ form.nuotrauka(class="form-control-file") }}
+                {% if form.nuotrauka.errors %}
+                    {% for error in form.nuotrauka.errors %}
+                        <span class="text-danger">{{ error }}</span></br>
+                    {% endfor %}
+                {% endif %}
+            </div>
         </fieldset>
         <div class="form-group">
             {{ form.submit(class="btn btn-outline-info") }}
@@ -69,11 +81,15 @@ Panašus puslapis, kaip ir registracijos formoje, bet paliktas tik vardo ir el. 
 
 ## Pakeičiame paskyros Flask funkciją:
 ```python
+
 @app.route("/paskyra", methods=['GET', 'POST'])
 @login_required
 def paskyra():
     form = forms.PaskyrosAtnaujinimoForma()
     if form.validate_on_submit():
+        if form.nuotrauka.data:
+            nuotrauka = save_picture(form.nuotrauka.data)
+            current_user.nuotrauka = nuotrauka
         current_user.vardas = form.vardas.data
         current_user.el_pastas = form.el_pastas.data
         db.session.commit()
@@ -82,7 +98,27 @@ def paskyra():
     elif request.method == 'GET':
         form.vardas.data = current_user.vardas
         form.el_pastas.data = current_user.el_pastas
-    return render_template('paskyra.html', title='Account', form=form)
+    nuotrauka = url_for('static', filename='profilio_nuotraukos/' + current_user.nuotrauka)
+    return render_template('paskyra.html', title='Account', form=form, nuotrauka=nuotrauka)
+```
+
+## Pridėdami nuotraukos išsaugojimo funkciją:
+```python
+import secrets
+from PIL import Image
+
+def save_picture(form_picture):
+    random_hex = secrets.token_hex(8)
+    _, f_ext = os.path.splitext(form_picture.filename)
+    picture_fn = random_hex + f_ext
+    picture_path = os.path.join(app.root_path, 'static/profilio_nuotraukos', picture_fn)
+
+    output_size = (125, 125)
+    i = Image.open(form_picture)
+    i.thumbnail(output_size)
+    i.save(picture_path)
+
+    return picture_fn
 ```
 Paaiškinimai:
 * Atkeipkite dėmesį, kad atnaujinant duomenis, vartotojas ne ieškomas duomenų bazėje, o tiesiog pakeičiami prisijungto vartotojo (current_user) duomenys ir padaromas db.session.commit(). To užtenka norint atnaujinti vartotojo duomenis.
