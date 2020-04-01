@@ -284,8 +284,62 @@ class SlaptazodzioAtnaujinimoForma(FlaskForm):
         </form>
     </div>
 {% endblock content %}
+```
 
 # Klaidų (404, 403, 500) puslapių kūrimas
 
+## Sukuriame klaidų sugaudymo Flask funkcijas
+```python
+@app.errorhandler(404)
+def klaida_404(klaida):
+    return render_template("404.html"), 404
 
+@app.errorhandler(403)
+def klaida_403(klaida):
+    return render_template("403.html"), 403
+
+@app.errorhandler(500)
+def klaida_500(klaida):
+    return render_template("500.html"), 500
 ```
+Ant funkcijų turi būti spec. dekoratorius su paduotu klaidos kodu. Gražinamas klaidos html puslapis ir klaidos kodas.
+
+## Sukuriame html puslapius, kurie bus rodomi įvykus tam tikrai klaidai:
+
+404:
+```jinja
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="content-section">
+        <h1>Oops. Puslapis nerastas (404)</h1>
+        <p>Šis puslapis neegzistuoja. Pabandykite įvesti kitą adresą</p>.
+    </div>
+{% endblock %}
+```
+
+403:
+```jinja
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="content-section">
+        <h1>Jūs neturite teisių atlikti šio veiksmo (403)</h1>
+        <p>Patikrinkite savo paskyrą ir bandykite dar kartą</p>.
+    </div>
+{% endblock %}
+```
+
+500:
+```jinja
+{% extends "base.html" %}
+
+{% block content %}
+    <div class="content-section">
+        <h1>Kažkas negerai (500)</h1>
+        <p>Serveris laikinai neveikia. Bandykite vėliau</p>.
+    </div>
+{% endblock %}
+```
+
+# Užduotis
