@@ -284,4 +284,8 @@ class SlaptazodzioAtnaujinimoForma(FlaskForm):
         </form>
     </div>
 {% endblock content %}
+
+# Klaidų (404, 403, 500) puslapių kūrimas
+
+
 ```
