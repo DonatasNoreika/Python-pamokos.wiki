@@ -180,7 +180,7 @@ class Vartotojas(db.Model, UserMixin):
 * Gražiname sugeneruotą kodą (žetoną), kuris bus įdedamas į laikiną nuorodą pašte
 
 ## Kai vartotojas paspaudžia nuorodą laiške
-## Slaptažodžio atnaujinimo Flask metodas:
+## Slaptažodžio nunulinimo Flask metodas:
 ```python
 @app.route("/reset_password/<token>", methods=['GET', 'POST'])
 def reset_token(token):
@@ -231,3 +231,57 @@ class Vartotojas(db.Model, UserMixin):
 * Statinis metodas verify_reset_token(token) inicijuoja serializatorių.
 * Iš jo bandomas gauti vartotojo ID
 * Jei pavyksta, gražinamas vartotojo objektas (rastas pagal ID), jei ne (pvz. jei žetono galiojimas pasibaigęs) - gražinama None.
+
+## Slaptažodžio nunulinimo forma:
+```python
+class SlaptazodzioAtnaujinimoForma(FlaskForm):
+    slaptazodis = PasswordField('Slaptažodis', validators=[DataRequired()])
+    patvirtintas_slaptazodis = PasswordField('Pakartokite slaptažodį', validators=[DataRequired(), EqualTo('slaptazodis')])
+    submit = SubmitField('Atnaujinti Slaptažodį')
+```
+## Joje reikia tik patvirtinto slaptažodžio
+
+## Slaptažodžio nunulinimo puslapio html:
+
+```python
+{% extends "base.html" %}
+{% block content %}
+    <div class="content-section">
+        <form method="POST" action="">
+            {{ form.hidden_tag() }}
+            <fieldset class="form-group">
+                <legend class="border-bottom mb-4">Slaptažodžio pakeitimas</legend>
+                <div class="form-group">
+                    {{ form.slaptazodis.label(class="form-control-label") }}
+                    {% if form.slaptazodis.errors %}
+                        {{ form.slaptazodis(class="form-control form-control-lg is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.slaptazodis.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.slaptazodis(class="form-control form-control-lg") }}
+                    {% endif %}
+                </div>
+                <div class="form-group">
+                    {{ form.patvirtintas_slaptazodis.label(class="form-control-label") }}
+                    {% if form.patvirtintas_slaptazodis.errors %}
+                        {{ form.patvirtintas_slaptazodis(class="form-control form-control-lg is-invalid") }}
+                        <div class="invalid-feedback">
+                            {% for error in form.patvirtintas_slaptazodis.errors %}
+                                <span>{{ error }}</span>
+                            {% endfor %}
+                        </div>
+                    {% else %}
+                        {{ form.patvirtintas_slaptazodis(class="form-control form-control-lg") }}
+                    {% endif %}
+                </div>
+            </fieldset>
+            <div class="form-group">
+                {{ form.submit(class="btn btn-outline-info") }}
+            </div>
+        </form>
+    </div>
+{% endblock content %}
+```
