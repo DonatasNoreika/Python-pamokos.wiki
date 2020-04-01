@@ -159,7 +159,7 @@ Paaiškinimai:
 * Sugeneruojamas el. laiškas su nuorodą į kitą Flask funkciją reset_token() bei gautu žetonu.
 * Laiškas išsiunčiamas per mail objektą.
 
-## Žetono sugeneravimo metodas:
+## Žetono (token) sugeneravimo metodas:
 ```python
 from itsdangerous import TimedJSONWebSignatureSerializer as Serializer
 
