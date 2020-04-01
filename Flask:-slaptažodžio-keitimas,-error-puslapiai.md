@@ -347,4 +347,4 @@ Ant funkcijų turi būti spec. dekoratorius su paduotu klaidos kodu. Gražinamas
 
 # Atsakymas
 
-[Biudžeto programa su slaptažodžio atnaujinimu, įdėtais klaidų puslapiais](https://github.com/DonatasNoreika/biudzetas_treciadienis)
+[Biudžeto programa su slaptažodžio atnaujinimu, klaidų puslapiais](https://github.com/DonatasNoreika/biudzetas_treciadienis)
