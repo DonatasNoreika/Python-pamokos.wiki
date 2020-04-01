@@ -178,3 +178,33 @@ class Vartotojas(db.Model, UserMixin):
 * Iš itsdangerous importuojame serializatorių
 * Jam paduodame mūsų programos SECRET_KEY ir laiką, kurį žetonas bus aktyvus
 * Gražiname sugeneruotą kodą (žetoną), kuris bus įdedamas į laikiną nuorodą pašte
+
+## Kai vartotojas paspaudžia nuorodą laiške
+## Slaptažodžio atnaujinimo Flask metodas:
+```python
+@app.route("/reset_password/<token>", methods=['GET', 'POST'])
+def reset_token(token):
+    if current_user.is_authenticated:
+        return redirect(url_for('home'))
+    user = Vartotojas.verify_reset_token(token)
+    if user is None:
+        flash('Užklausa netinkama arba pasibaigusio galiojimo', 'warning')
+        return redirect(url_for('reset_request'))
+    form = forms.SlaptazodzioAtnaujinimoForma()
+    if form.validate_on_submit():
+        hashed_password = bcrypt.generate_password_hash(form.slaptazodis.data).decode('utf-8')
+        user.slaptazodis = hashed_password
+        db.session.commit()
+        flash('Tavo slaptažodis buvo atnaujintas! Gali prisijungti', 'success')
+        return redirect(url_for('prisijungti'))
+    return render_template('reset_token.html', title='Reset Password', form=form)
+```
+* Iš vartotojo klasės kviečiamas metodas verify_reset_token(token), kuris patikrina, ar vartotojo nuorodos žetonas dar aktyvus ir gražina susijusio vartotojo objektą.
+* Jei ši funkcija objekto negražina, rodoma klaida, kad nuoroda pasibaigus arba negalioja ir vėl nukreipiama į slaptažodžio atnaujinimo puslapį.
+* Inicijuojama slaptažodžio atnaujinimo forma ir vartotojas nukreipiamas į reset_token.html puslapį, iš kurio pasiimamas naujas slaptažodis.
+* Jei naujas slaptažodis patvirtinamas, jis vėl encryptinamas ir pakeičiamas to vartotojo slaptažodis duomenų bazėje.
+
+## Žetono patvirtinimo metodas Vartotojo klasėje:
+```python
+
+```
