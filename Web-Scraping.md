@@ -100,3 +100,7 @@ with open("Telia Samsung telefonai.csv", "w", encoding="UTF-8", newline='') as f
         except:
             pass
 ```
+
+# Užduotys
+1. Išbandyti Web Scraping temoje aprašytus žingsnius.
+2. Nuskaityti aktualius duomenis už norimos svetainės.
