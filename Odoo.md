@@ -7,4 +7,4 @@
 
 2 diegimo būdai:
 Instaliacinis failas (package installer)
-Šaltinio (GIT) diegimas ir paleidimas PyCharm programoje (
+Šaltinio (GIT) diegimas ir paleidimas PyCharm programoje (Source install)
