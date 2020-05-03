@@ -1,4 +1,4 @@
-Kurso planas:
+# Kurso planas:
 2 savaitės, 9 pamokos
 
 ### 1 paskaita
