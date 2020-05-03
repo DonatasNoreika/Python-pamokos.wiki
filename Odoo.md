@@ -1,13 +1,13 @@
 Kurso planas:
 2 savaitės, 9 pamokos
 
-1 paskaita
+**1 paskaita**
 * Pristatymas
 * diegimas (2 būdai),
 * minimalus modulis,
 * laukų tipai,
 * Ryšiai (many2one, Many2many, One2many), ryšių viewai
-2 paskaita
+**2 paskaita**
 * Viewai (form view, tree view, pivot, kanban, calendar, gannt, graph)
 * Teisės
 3 paskaita
