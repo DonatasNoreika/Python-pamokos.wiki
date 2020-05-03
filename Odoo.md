@@ -1,1 +1,6 @@
-Eddddd
+1 pamoka
+
+Įžanga
+
+Diegimas:
+https://www.odoo.com/documentation/13.0/setup/install.html#source-install
