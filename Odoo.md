@@ -8,3 +8,5 @@
 2 diegimo būdai:
 * Instaliacinis failas (Packaged installer)
 * Šaltinio (GIT) diegimas ir paleidimas PyCharm programoje (Source install)
+
+## PyCharm nustatymas
