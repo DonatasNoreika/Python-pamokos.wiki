@@ -34,6 +34,10 @@
 
 
 ***
+# Programa, kurią kursime šio kurso metu:
+
+
+***
 
 
 # 1 pamoka
