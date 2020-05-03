@@ -49,3 +49,5 @@ Kurso planas:
 * Šaltinio (GIT) diegimas ir paleidimas PyCharm programoje (Source install)
 
 ## PyCharm nustatymas
+
+## Pirmojo modulio sukūrimas
