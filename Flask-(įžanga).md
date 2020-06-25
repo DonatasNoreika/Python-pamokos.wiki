@@ -173,6 +173,46 @@ if __name__ == "__main__":
 </html>
 ```
 
+## Naudojame base.html šabloną:
+
+Failas templates/base.html:
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Mano puslapis</title>
+</head>
+
+<div>
+  <h1>Sveiki,</h1>
+  <p>Čia yra mano super puslapis!</p>
+</div>
+<div class="container">
+  {% block content %}{% endblock %}
+</div>
+<body>
+```
+
+Failas templates/login.html:
+```html
+{% extends "base.html" %}
+{% block content %}
+<form action="#" method="post">
+    <p>Vardas:</p>
+    <p><input type="text" name="vardas"/></p>
+    <p><input type="submit" value="submit"/></p>
+</form>
+{% endblock %}
+```
+
+Failas templates/greetings.html:
+```html
+{% extends "base.html" %}
+{% block content %}
+<h1>{{vardas}}, sveikiname prisijungus!</h1>
+{% endblock %}
+```
+
 # Užduotys
 1. Sukurti programą, kuri turėtų statinį puslapį, pvz. localhost:5000 su norimu tekstu (rekomenduojama naudoti šablonus)
 2. Sukurti programą, kuri įvedus norimą žodį adreso eilutėje (po / simbolio) ir paspaudus ENTER, atspausdintų jį penkis kartus.
