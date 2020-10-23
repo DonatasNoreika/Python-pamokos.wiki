@@ -261,6 +261,127 @@ Faile base.html:
 </html>
 ```
 
+# Duomenų bazės sukūrimas
+
+Flask leidžia mums dirbti su duomenų bazėmis, praktiškai nesitepant rankų į SQL 
+užklausas. Viskuo pasirūpina modulis Flask-SQLAlchemy. Iš principo tai yra 
+SQLAlchemy, optimizuota flaskui. Diegiasi *pip install Flask-SQLAlchemy*.
+
+Susikurkime pirmą duomenų bazę:
+```python
+import os
+from flask import Flask
+from flask_sqlalchemy import SQLAlchemy
+
+basedir = os.path.abspath(os.path.dirname(__file__))
+# pilnas kelias iki šio failo.
+app = Flask(__name__)
+
+app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///'+os.path.join(basedir, 'data.sqlite')
+# nustatėme, kad mūsų duomenų bazė bus šalia šio failo esants data.sqlite failas
+app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
+# neseksime kiekvienos modifikacijos
+db = SQLAlchemy(app)
+# sukuriame duomenų bazės objektą
+# sukurkime modelį užklausos formai, kuris sukurs duomenų bazėje lentelę
+
+
+class Query(db.Model):
+    # DB lentelei priskiria pavadinimą, jei nenurodysite, priskirs automatiškai pagal klasės pavadinimą.
+    __tablename__ = 'messages'
+    id = db.Column(db.Integer, primary_key=True)  # stulpelis, kurio reikšmės integer. Taip pat jis bus primary_key.
+    name = db.Column(db.String(80), nullable=False)
+    email = db.Column(db.String(120), unique=True, nullable=False)
+    message = db.Column(db.Text, nullable=False)
+
+    def __init__(self, name, email, message):
+        self.name = name
+        self.email = email
+        self.message = message
+
+    def __repr__(self):
+        return f'{self.name} - {self.email}'
+```
+*class Query* yra aprašyta mūsų duomenų bazės lentelė. Paleidus šį failą, duomenų bazė nesusikurs, reikia inicijuoti šį 
+veiksmą iš išorės (konsolės arba kito .py skripto). Susikurkime dar vieną python failą:
+
+```python
+from app import db, Message
+
+db.create_all()  # sukurs mūsų lentelę DB
+
+# Iš karto inicijuosime testams keletą įrašų:
+jonas = Message('Jonas', 'jonas@mail.com', 'Kažkoks labai rimtas atsiliepimas.')
+antanas = Message('Antanas', 'antanas@mail.lt', 'Antano nuomonė labai svarbi.')
+juozas = Message('Juozas', 'juozukas@friends.lt', 'Aš labai piktas, nes blogai.')
+bronius = Message('Bronius', 'bronka@yahoo.com', 'Aš tai linksmas esu, man patinka.')
+
+# Pridėsime šiuos veikėjus į mūsų DB
+db.session.add_all([jonas, antanas, juozas, bronius])
+# .commit išsaugo pakeitimus
+db.session.commit()
+
+print(jonas.id)
+print(antanas.id)
+print(bronius.id)
+print(juozas.id)
+
+# 1
+# 2
+# 4
+# 3
+```
+*.create_all()* įrašė lentelę į DB, inicijuoti testiniai duomenys taip pat sėkmingai nukeliavo į lentelę, 
+atsispausdinome jų ID, kurie buvo sugeneruoti automatiškai.
+
+## Paprastos CRUD operacijos
+
+Susikurkime dar vieną failą, crud operacijų demonstracijai. Atsispausdinkime visus lentelėje esančius objektus:
+```python
+from app import db, Message
+
+all_messages = Message.query.all()
+print(all_messages)
+
+#  [Jonas - jonas@mail.com, Antanas - antanas@mail.lt, Juozas - juozukas@friends.lt, Bronius - bronka@yahoo.com]
+```
+Atsispausdinkime vieną iš objektų:
+```python
+message_1 = Message.query.get(1)
+print(message_1)
+
+# Jonas - jonas@mail.com
+```
+Išfiltruokime objektą pagal nurodytą požymį:
+```python
+message_antanas = Message.query.filter_by(name='Antanas')
+print(message_antanas.all())
+
+# [Antanas - antanas@mail.lt]
+```
+*filter_by* išrinks mums visus įrašus, kuriuose *name='Antanas'*
+
+Pakeiskime Antano el. paštą:
+```python
+antanas = Message.query.get(2)
+antanas.email = 'geras.zmogus@lrs.lt'
+db.session.add(antanas)
+db.session.commit()
+print(Message.query.all())
+
+# [Jonas - jonas@mail.com, Antanas - geras.zmogus@lrs.lt, Juozas - juozukas@friends.lt, Bronius - bronka@yahoo.com]
+```
+
+Ištrinkime Joną:
+```python
+jonas = Message.query.get(1)
+db.session.delete(jonas)
+db.session.commit()
+print(Message.query.all())
+
+# [Antanas - geras.zmogus@lrs.lt, Juozas - juozukas@friends.lt, Bronius - bronka@yahoo.com]
+```
+
 # Užduotys
 1. Sukurti programą, kuri turėtų statinį puslapį, pvz. localhost:5000 su norimu tekstu (rekomenduojama naudoti šablonus)
 2. Sukurti programą, kuri įvedus norimą žodį adreso eilutėje (po / simbolio) ir paspaudus ENTER, atspausdintų jį penkis kartus.
