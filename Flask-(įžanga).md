@@ -396,6 +396,8 @@ Sukurti programą, kuri puslapyje localhost:5000/keliamieji parodytų visus keli
 ## 4 užduotis
 Sukurti programą, kuri leistų įvesti metus ir paspaudus patvirtinimo mygtuką parodytų, ar jie yra keliamieji.
 
+## 5 užduotis (papildoma)
+Patobulinti anksčiau kurtą biudžeto programą, panaudojant Flask (bendravimui su vartotoju) ir SQLAlchemy (darbui su duomenų baze, kurioje bus saugomi
 
 ***
 [Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/wiki/Flask-atsakymai)
