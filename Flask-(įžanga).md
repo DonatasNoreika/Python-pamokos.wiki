@@ -305,6 +305,7 @@ class Query(db.Model):
 *class Query* yra aprašyta mūsų duomenų bazės lentelė. Paleidus šį failą, duomenų bazė nesusikurs, reikia inicijuoti šį 
 veiksmą iš išorės (konsolės arba kito .py skripto). Susikurkime dar vieną python failą:
 
+Faile query.py:
 ```python
 from app import db, Message
 
@@ -380,6 +381,51 @@ db.session.commit()
 print(Message.query.all())
 
 # [Antanas - geras.zmogus@lrs.lt, Juozas - juozukas@friends.lt, Bronius - bronka@yahoo.com]
+```
+
+# Programa su duomenų įrašymu į DB
+
+Failai query.py, templates/greetings.html ir templates/base.html - tokie patys, kaip pavyzdyje aukščiau
+
+Faile main.py:
+```python
+from query import db, Query, app
+from flask import request, render_template
+
+db.create_all()
+
+@app.route("/login", methods=['GET', 'POST'])
+def login():
+    if request.method == "POST":
+        name = request.form['name']
+        email = request.form['email']
+        message = request.form['message']
+        query = Query(name, email, message)
+        db.session.add(query)
+        db.session.commit()
+        return render_template("greetings.html")
+    elif request.method == "GET":
+        return render_template("login.html")
+
+if __name__ == "__main__":
+    app.run(debug=True)
+
+```
+
+Faile templates/login.html:
+```python
+{% extends "base.html" %}
+{% block content %}
+<form action="#" method="post">
+    <p>Vardas:</p>
+    <p><input type="text" name="name"/></p>
+    <p>El. paštas:</p>
+    <p><input type="text" name="email"/></p>
+    <p>Žinutė:</p>
+    <p><input type="text" name="message"/></p>
+    <p><input type="submit" value="submit"/></p>
+</form>
+{% endblock %}
 ```
 
 # Užduotys
