@@ -182,7 +182,7 @@ Failas templates/base.html:
 <head>
   <title>Mano puslapis</title>
 </head>
-
+<body>
 <div>
   <h1>Sveiki,</h1>
   <p>Čia yra mano super puslapis!</p>
@@ -191,6 +191,7 @@ Failas templates/base.html:
   {% block content %}{% endblock %}
 </div>
 <body>
+</html>
 ```
 
 Failas templates/login.html:
