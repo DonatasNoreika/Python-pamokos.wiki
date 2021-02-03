@@ -32,5 +32,4 @@ Programos reikalavimai:
 
 # Papildomai:
 * Sukurti programos logerį/logerius
-* Sukurti grafinę vartotojo sąsają (su Tkinter, Flask, ar dar kuo)
 * Padaryti, kad balansui pasiekus minusą, būtų išsiunčiamas perspėjimo el. laiškas nurodytu adresu
