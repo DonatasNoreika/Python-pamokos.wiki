@@ -31,7 +31,6 @@ Programos reikalavimai:
 * Padaryti naują meniu punktą, kurį pasirinkus būtų išvalyti visi programos duomenys (visi pajamų ir išlaidų įrašai).
 
 # Papildomai:
-* Visiems programos metodams sukurti UNIT testus
 * Sukurti programos logerį/logerius
 * Sukurti grafinę vartotojo sąsają (su Tkinter, Flask, ar dar kuo)
 * Padaryti, kad balansui pasiekus minusą, būtų išsiunčiamas perspėjimo el. laiškas nurodytu adresu
