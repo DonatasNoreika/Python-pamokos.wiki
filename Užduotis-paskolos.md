@@ -43,6 +43,5 @@ Linijinio mokėjimo grafiko pavyzdys:
 Padaryti validaciją vartotojo įvedamiems duomenims. Pvz, vietoje sumos įvedus žodį, programa ne lūžtų, o paprašytų dar kartą įvesti duomenis teisingai. Galima panaudoti Regex, Try/Except, get/set metodus ir kt.
 * Sukurti papildomą meniu punktą, kurį pasirinkus įvestos paskolos duomenys būtų išsiųsti vartotojo nurodytu el. pašto adresu.
 * Sukurti programos logerį/logerius
-* Paskolos mokėjimo grafiko skaičiavimo metodui sukurkite UNIT testą su keliomis bandomosiomis paskolomis
 
 [Atsakymas (minimali versija su konsole)](https://github.com/DonatasNoreika/paskolos_console)
