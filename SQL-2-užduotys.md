@@ -1,4 +1,4 @@
-Parsisiųskite [lentelę](https://github.com/robotautas/kursas/blob/master/DB/db2/darbuotojai2.db), atsidarykite ją programoje [DB Browser for SQLite](https://sqlitebrowser.org/) ir skiltyje "Execute SQL" atlikite šias SQL užklausas:
+Parsisiųskite [lentelę "darbuotojai2.db"](https://github.com/robotautas/kursas/blob/master/DB/db2/darbuotojai2.db), atsidarykite ją programoje [DB Browser for SQLite](https://sqlitebrowser.org/) ir skiltyje "Execute SQL" atlikite šias SQL užklausas:
 
 1. Išrinkite duomenis apie darbuotoją (asmens kodą, vardą ir pavarde) iš lenteles DARBUOTOJAS,
 kuris gimęs 1988 m. liepos 20 d.
