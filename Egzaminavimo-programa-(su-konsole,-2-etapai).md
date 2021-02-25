@@ -1,6 +1,6 @@
 Tikslas: sukurti egzaminavimo programą, kuri vartotojui pateiktų klausimus, leistų pasirinkti atsakymus, išsprendus testą parodytų rezultatą.
 
-# 1 etapas
+# 1 etapas - DB projektavimas ir sukūrimas
 
 Suprojektuoti duomenų bazę (nupaišant diagramą) ir sukurti sqlite duomenų bazę, kuri:
 * Saugotų testo klausimus, atsakymus, informaciją, kuris atsakymas teisingas.
