@@ -9,3 +9,5 @@ Suprojektuoti duomenų bazę (nupaišant diagramą) ir sukurti sqlite duomenų b
 * Pageidautina, kad klausimas galėtų turėti neribotą kiekį atsakymų
 * Pageidautina, būtų saugoma detali kiekvieno vartotojo sprendimo informacija (kiekvienas sprendimo klausimas ir pasirinktas atsakymas)
 * Pageidautina, kad po klausimu galima būtų pažymėti kelis teisingus atsakymus
+
+Pabandyti užpildyti sukurtą duomenų bazę duomenimis
