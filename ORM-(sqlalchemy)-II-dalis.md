@@ -254,4 +254,4 @@ tevas.vaikai.remove(vaikas1)
 session.commit()
 ```
 
-[Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/tree/master/Programos/SqlAlchemy-II%20-%20biblioteka%2C%20s%C4%85skaitos)(seni)
+[Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/tree/master/Programos/SqlAlchemy-II%20-%20biblioteka%2C%20s%C4%85skaitos) (seni)
