@@ -12,4 +12,4 @@ Suprojektuoti duomenų bazę (nupaišant diagramą) ir sukurti sqlite duomenų b
 
 Pabandyti užpildyti sukurtą duomenų bazę duomenimis
 
-# 2 etapas - programos sukūrimas su SQLAlchemy:
+# 2 etapas - programos sukūrimas su SQLAlchemy
