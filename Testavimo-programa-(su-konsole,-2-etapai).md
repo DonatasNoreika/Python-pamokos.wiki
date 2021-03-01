@@ -11,3 +11,5 @@ Suprojektuoti duomenų bazę (nupaišant diagramą) ir sukurti sqlite duomenų b
 * Pageidautina, būtų saugoma detali kiekvieno vartotojo sprendimo informacija (kiekvienas sprendimo klausimas ir pasirinktas atsakymas)
 
 Pabandyti užpildyti sukurtą duomenų bazę duomenimis
+
+# 2 etapas - programos sukūrimas su SQLAlchemy:
