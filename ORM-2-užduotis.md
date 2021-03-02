@@ -4,7 +4,6 @@ Padaryti programą, kurį leistų įvesti asmenis, bankus, asmenims priskirti s�
 * Bankas turi pavadinimą, adresą, banko kodą, SWIFT kodą
 * Sąskaita turi numerį, balansą, priskirtą asmenį ir banką
 * Asmuo gali turėti daug sąskaitų tame pačiame arba skirtinguose bankuose
-* Asmuo gali turėti daug sąskaitų skirtinguose bankuose
 
 1. Padaryti duomenų bazės schemą (galima ją parodyti dėstytojui).
 2. Sukurti programą su UI konsolėje, kuri leistų įvesti asmenis, bankus, sąskaitas. Leistų vartotojui peržiūrėti savo sąskaitas ir jų informaciją, pridėti arba nuimti iš jų pinigų. Taip pat leistų bendrai peržiūrėti visus bankus, vartotojus, sąskaitas ir jų informaciją.
