@@ -11,6 +11,7 @@ Suprojektuoti duomenų bazę (nupaišant diagramą) ir sukurti sqlite duomenų b
 * Pageidautina, būtų saugoma detali kiekvieno vartotojo sprendimo informacija (kiekvienas sprendimo klausimas ir pasirinktas atsakymas)
 
 Pabandyti užpildyti sukurtą duomenų bazę duomenimis
+Projektavimui galite naudoti [https://app.sqldbm.com/](https://app.sqldbm.com/)
 
 # 2 etapas - programos UI sukūrimas su SQLAlchemy
 Padaryti programos UI su konsole, naudojant SQLAlchemy (be tiesioginių sql užklausų), kuri:
