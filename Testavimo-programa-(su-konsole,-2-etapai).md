@@ -13,3 +13,12 @@ Suprojektuoti duomenų bazę (nupaišant diagramą) ir sukurti sqlite duomenų b
 Pabandyti užpildyti sukurtą duomenų bazę duomenimis
 
 # 2 etapas - programos sukūrimas su SQLAlchemy
+Padaryti programos UI su konsole, naudojant SQLAlchemy (be tiesioginių sql užklausų), kuri:
+* Parodytų vartotojui testo klausimus su atsakymais.
+* Leistų pasirinkti klausimą (-us), išsprendus testą parodytų rezultatą (kiek iš kiek klausimų yra teisingi).
+* Leistų sukurti vartotojus ir juos pasirinkti.
+* Išsaugotų kiekvieno sprendimo informaciją: datą, rezultatą.
+* Išsaugotų kiekvieną atsakytą klausimą ir pasirinktą atsakymą (-us), kad vėliau juos galima būtų peržiūrėti.
+* Leistų įvesti naujus testus su klausimais ir atsakymais.
+
+Jei jūsų 1 etape sukurta duomenų bazė neleidžia padaryti kažkurių iš aprašytų funkcijų, darykite programą pagal savo suprojektuotą duomenų bazę.
