@@ -17,7 +17,7 @@ Projektavimui galite naudoti [https://app.sqldbm.com/](https://app.sqldbm.com/)
 # 2 etapas - programos UI sukūrimas su SQLAlchemy
 Padaryti programos UI su konsole, naudojant SQLAlchemy (be tiesioginių sql užklausų), kuri:
 * Parodytų vartotojui testo klausimus su atsakymais.
-* Leistų pasirinkti klausimą (-us), išsprendus testą parodytų rezultatą (kiek iš kiek klausimų yra teisingi).
+* Leistų pasirinkti atsakymą (-us), išsprendus testą parodytų rezultatą (kiek iš kiek klausimų yra teisingi).
 * Leistų sukurti vartotojus ir juos pasirinkti.
 * Išsaugotų kiekvieno sprendimo informaciją: datą, rezultatą.
 * Išsaugotų kiekvieną atsakytą klausimą ir pasirinktą atsakymą (-us), kad vėliau juos galima būtų peržiūrėti.
