@@ -153,7 +153,7 @@ def new_parent():
 
 # Užduotis
 
-Padaryti sąskaitų programą pagal DB 4 užduotį (objektai: asmenys, bankai, sąskaitos).
+Padaryti sąskaitų programą pagal ORM 2 užduotį (objektai: asmenys, bankai, sąskaitos).
 
 # Atsakymas
 
