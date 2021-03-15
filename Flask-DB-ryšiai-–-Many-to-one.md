@@ -153,7 +153,7 @@ def new_parent():
 
 # Užduotis
 
-Padaryti sąskaitų programą pagal ORM 2 užduotį (objektai: asmenys, bankai, sąskaitos).
+Padaryti sąskaitų programą pagal [ORM 2 užduotį](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-2-u%C5%BEduotis) (objektai: asmenys, bankai, sąskaitos).
 
 # Atsakymas
 
