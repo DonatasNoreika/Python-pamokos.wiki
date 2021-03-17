@@ -1,4 +1,4 @@
-Pagal [ORM 2 užduotį](https://github.com/robotautas/kursas/wiki/ORM-2-u%C5%BEduotis) sukurti Flask/SQLalchemy programą, kuri:
+Pagal [ORM 2 užduotį](https://github.com/robotautas/kursas/wiki/ORM-2-u%C5%BEduotis) sukurti Flask/SQLalchemy programą (svetainę), kuri:
 * Leistų pridėti (ištrinti, redaguoti) vartotojus ir juos peržiūrėti.
 * Leistų pridėti (ištrinti, redaguoti) produktus ir juos peržiūrėti.
 * Leistų pridėti (ištrinti, redaguoti) užsakymus ir juos peržiūrėti.
