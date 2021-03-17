@@ -5,3 +5,5 @@ Pagal [ORM 2 užduotį](https://github.com/robotautas/kursas/wiki/ORM-2-u%C5%BEd
 * Į norimą užsakymą leistų pridėti (ištrinti, redaguoti) prekes ir jų kiekius (eilutėmis). Tai būtų atvaizduojama pačiame užsakyme.
 * Paskaičiuotų kiekvienos užsakytos prekės sumą (prekės kaina * kiekis).
 * Paskaičiuotų bendrą užsakymo sumą.
+
+![](https://raw.githubusercontent.com/robotautas/kursas/master/DB/db4/uzduotis.png)
