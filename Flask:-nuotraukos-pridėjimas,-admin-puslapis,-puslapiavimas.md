@@ -168,7 +168,7 @@ Paaiškinimai:
 
 # Įrašų puslapiavimas svetainėje
 
-## Pakoreguojame įrašų atvaizdavima Flask punkcijoje:
+## Pakoreguojame įrašų atvaizdavimą Flask punkcijoje:
 ```python
 @app.route("/irasai")
 @login_required
