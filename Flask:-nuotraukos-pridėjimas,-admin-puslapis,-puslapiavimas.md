@@ -228,7 +228,9 @@ Paaiškinimai:
 * Antras {% if visi_irasai.page == page_num %} atfiltruoja aktyvaus puslapio rodinį: jam pritaikytas kitoks stilius (spalva), nei neaktyviems puslapiams, kurių rodinys atvaizduojamas {% else %} skiltyje.
 
 # Užduotis
-Į biudžeto programą įdėti šioje paskaitoje aptartas funkcijas: paskyros redagavimą su nuotraukos pridėjimu, admin puslapį, biudžeto įrašų puslapiavimą. Tuos pačius dalykus galima pritaikyti ir savo egzaminavimo programai.
+Į biudžeto programą įdėti šioje paskaitoje aptartas funkcijas: paskyros redagavimą su nuotraukos pridėjimu, admin puslapį, biudžeto įrašų puslapiavimą. 
+
+Tuos pačius dalykus galima pritaikyti ir kitai kurtai Flask programai (pvz. prekių užsakymo, egzaminavimo).
 
 # Atsakymas
 
