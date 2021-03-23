@@ -343,8 +343,8 @@ Ant funkcijų turi būti spec. dekoratorius su paduotu klaidos kodu. Gražinamas
 ```
 
 # Užduotis
-Į biudžeto programą įdėti šioje paskaitoje aptartas funkcijas: slaptažodžio atnaujinimą, klaidų puslapius. Tuos pačius dalykus galima pritaikyti ir savo egzaminavimo programai.
-
+Į biudžeto programą įdėti šioje paskaitoje aptartas funkcijas: slaptažodžio atnaujinimą, klaidų puslapius.
+Tuos pačius dalykus galima pritaikyti ir kitai kurtai Flask programai (pvz. prekių užsakymo, egzaminavimo).
 # Atsakymas
 
 [Biudžeto programa su slaptažodžio atnaujinimu, klaidų puslapiais](https://github.com/DonatasNoreika/biudzetas_treciadienis)
