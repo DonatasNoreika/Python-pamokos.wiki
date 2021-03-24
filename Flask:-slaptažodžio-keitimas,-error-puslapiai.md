@@ -158,6 +158,7 @@ Paaiškinimai:
 * Per vartotojo metodą get_reset_token() sugeneruojamas unikalus atnaujinimo žetonas, kuris bus naudojamas slaptažodžio atnaujinimo nuorodai suformuoti.
 * Sugeneruojamas el. laiškas su nuorodą į kitą Flask funkciją reset_token() bei gautu žetonu.
 * Laiškas išsiunčiamas per mail objektą.
+* SVARBU: mail = Mail(app) objektą inicijuokite po konfiguracijos nustatymo, o ne prieš (nes kitaip siuntimas neveiks).
 
 ## Žetono (token) sugeneravimo metodas:
 ```python
