@@ -132,13 +132,13 @@ class UzklausosAtnaujinimoForma(FlaskForm):
 ```python
 from flask_mail import Message, Mail
 
-mail = Mail(app)
-
 app.config['MAIL_SERVER'] = 'smtp.gmail.com'
 app.config['MAIL_PORT'] = 587
 app.config['MAIL_USE_TLS'] = True
 app.config['MAIL_USERNAME'] = MAIL_USERNAME
 app.config['MAIL_PASSWORD'] = MAIL_PASSWORD
+
+mail = Mail(app)
 
 def send_reset_email(user):
     token = user.get_reset_token()
