@@ -8,3 +8,6 @@ Pagal [ORM 2 užduotį](https://github.com/robotautas/kursas/wiki/ORM-2-u%C5%BEd
 * Leistų pakeisti užsakymo statusą.
 
 ![](https://raw.githubusercontent.com/robotautas/kursas/master/DB/db4/uzduotis.png)
+
+
+[Atsakymas](https://github.com/DonatasNoreika/prekiu_uzsakymas)
