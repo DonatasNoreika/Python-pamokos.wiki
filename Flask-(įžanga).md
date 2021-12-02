@@ -287,7 +287,7 @@ db = SQLAlchemy(app)
 # sukurkime modelį užklausos formai, kuris sukurs duomenų bazėje lentelę
 
 
-class Query(db.Model):
+class Message(db.Model):
     # DB lentelei priskiria pavadinimą, jei nenurodysite, priskirs automatiškai pagal klasės pavadinimą.
     __tablename__ = 'messages'
     id = db.Column(db.Integer, primary_key=True)  # stulpelis, kurio reikšmės integer. Taip pat jis bus primary_key.
