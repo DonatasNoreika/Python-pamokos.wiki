@@ -21,10 +21,12 @@ soup = BeautifulSoup(source, 'html.parser')
 blokas = soup.find('div', class_ = 'headline')
 
 kategorija = blokas.find('div', class_ = 'headline-category').text.strip()
-
 tekstas = blokas.find('a', class_ = 'CBarticleTitle').text.strip()
+linkas = blokas.find('a', class_="CBarticleTitle")['href']
+
 print(kategorija)
 print(tekstas)
+print(linkas)
 ```
 
 ### Kaip gauti visų blokų informaciją:
@@ -41,8 +43,10 @@ for blokas in blokai:
     try:
         kategorija = blokas.find('div', class_ = 'headline-category').text.strip()
         tekstas = blokas.find('a', class_ = 'CBarticleTitle').text.strip()
+        linkas = blokas.find('a', class_="CBarticleTitle")['href']
         print(kategorija)
         print(tekstas)
+        print(linkas)
     except:
         pass
 ```
@@ -61,13 +65,15 @@ blokai = soup.find_all('div', class_ = 'headline')
 with open("delfi naujienos.csv", "w", encoding="UTF-8", newline='') as failas:
 
     csv_writer = csv.writer(failas)
+    csv_writer.writerow(['KATEGORIJA', 'ANTRAŠTĖ', 'NUORODA'])
 
-    csv_writer.writerow(['Kategorija', 'Tekstas'])
     for blokas in blokai:
         try:
             kategorija = blokas.find('div', class_ = 'headline-category').text.strip()
             tekstas = blokas.find('a', class_ = 'CBarticleTitle').text.strip()
-            csv_writer.writerow([kategorija, tekstas])
+            linkas = blokas.find('a', class_="CBarticleTitle")['href']
+            print(kategorija, tekstas, linkas)
+            csv_writer.writerow([kategorija, tekstas, linkas])
         except:
             pass
 ```
