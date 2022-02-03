@@ -24,7 +24,7 @@
 * Mėnesio likutis paskaičiuojamas iš mėnesio gražintinos sumos atimant gražintiną to mėnesio sumos dalį.
 * Mėnesio palūkanos paskaičiuojamos pagal tokią formulę:
 (mėnesio likutis * palūkanos) / 12 (nes nurodomos metinės palūkanos)
-* Mėnesio bendra mokėtina suma paskaičiuojama prie mėnesio likučio pridėjus priskaičiuotas palūkanas
+* Mėnesio bendra mokėtina suma paskaičiuojama prie gražintinos mėnesio sumos pridėjus priskaičiuotas palūkanas
 
 Linijinio mokėjimo grafiko pavyzdys:
 ![https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg)
