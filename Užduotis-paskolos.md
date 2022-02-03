@@ -23,7 +23,7 @@
 * Gražintina stabili mėnesio suma paskaičiuojama bendrą paskolos sumą padalinus iš termino (mėnesių).
 * Mėnesio likutis paskaičiuojamas iš mėnesio gražintinos sumos atimant gražintiną to mėnesio sumos dalį.
 * Mėnesio palūkanos paskaičiuojamos pagal tokią formulę:
-((mėnesio likutis * palūkanos) / 12 (nes nurodomos metinės palūkanos)
+(mėnesio likutis * palūkanos) / 12 (nes nurodomos metinės palūkanos)
 * Mėnesio bendra mokėtina suma paskaičiuojama prie mėnesio likučio pridėjus priskaičiuotas palūkanas
 
 Linijinio mokėjimo grafiko pavyzdys:
