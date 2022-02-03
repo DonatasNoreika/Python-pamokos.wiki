@@ -16,7 +16,6 @@
 * Klasė Paskola su savybėmis suma, terminas, palūkanos
 * Joje yra metodas paskolos_informacija(), kuris parodo paskolos informaciją (suma, terminas, palūkanos), mokėtinų palūkanų sumą bei bendrą mokėtiną sumą
 * Joje yra metodas mokejimo_grafikas(), kuris parodo visą mokėjimo grafiko informaciją (lentelę)
-* Klasė Paskolos, kurioje saugomas visų įvestų paskolų sąrašas ir reikalingi metodai (pvz., kviečiami vartotojo iš main) - pradžioje nebūtina, tačiau ateityje bus reikalinga, tad verta sukurti iškart
 
 ## Paskolos mokėjimo grafiko skaičiavimo logika:
 * Iš vartotojo pasiimame: sumą, terminą ir palūkanų normą (procentais)
