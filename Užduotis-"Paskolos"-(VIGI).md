@@ -1,8 +1,3 @@
-## Vertinimo kriterijai:
-* Išbaigtumas
-* Kodo kokybė
-* Technologijų panaudojimas
-
 ## Sukurti programą, kuri:
 * Leistų vartotojui įvesti norimos paskolos sumą, palūkanas, terminą
 * Užklausus atspausdintų įvestos norimos paskolos duomenis, bendrą palūkanų sumą bei bendrą gražintiną sumą
@@ -21,6 +16,7 @@
 * Joje yra metodas mokejimo_grafikas(), kuris parodo visą mokėjimo grafiko informaciją (lentelę)
 
 ## Paskolos mokėjimo grafiko skaičiavimo logika:
+![https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg)
 * Iš vartotojo pasiimame: sumą, terminą ir palūkanų normą (procentais)
 * Gražintina stabili mėnesio suma paskaičiuojama bendrą paskolos sumą padalinus iš termino (mėnesių).
 * Mėnesio likutis paskaičiuojamas iš mėnesio gražintinos sumos atimant gražintiną to mėnesio sumos dalį.
@@ -28,8 +24,10 @@
 (mėnesio likutis * palūkanos) / 12 (nes nurodomos metinės palūkanos)
 * Mėnesio bendra mokėtina suma paskaičiuojama prie gražintinos mėnesio sumos pridėjus priskaičiuotas palūkanas
 
-Linijinio mokėjimo grafiko pavyzdys:
-![https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg)
+## Vertinimo kriterijai:
+* Išbaigtumas
+* Kodo kokybė
+* Technologijų panaudojimas
 
 # Papildomai (nebūtina):
 * Padaryti meniu punktą, kurį pasirinkus, parodytų visų prieš tai įvestų užklausų informaciją (papildomai galima padaryti, kad jas galima būtų koreguoti, atspausdinti pasirinktos paskolos išsamią informaciją bei mokėjimo grafiką)
