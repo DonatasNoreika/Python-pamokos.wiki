@@ -37,6 +37,4 @@
 * Sukurti papildomą meniu punktą, kurį pasirinkus įvestos paskolos duomenys būtų išsiųsti vartotojo nurodytu el. pašto adresu.
 * Sukurti programos logerį/logerius
 * Sukurti grafinę vartotojo sąsają su Tkinter
-* Padaryti, kad Flask atvaizduotų visą mokėjimo grafiką (Pandas?)
-* Padaryti, kad būtų atvaizduoti norimi grafikai apie paskolą (Matplotlib, Searborn)
 
