@@ -33,7 +33,7 @@ Linijinio mokėjimo grafiko pavyzdys:
 * Padaryti validaciją vartotojo įvedamiems duomenims. Pvz, vietoje sumos įvedus žodį, programa ne lūžtų, o paprašytų dar kartą įvesti duomenis teisingai. Galima panaudoti Regex, Try/Except, get/set metodus ir kt.
 * Sukurti papildomą meniu punktą, kurį pasirinkus įvestos paskolos duomenys būtų išsiųsti vartotojo nurodytu el. pašto adresu.
 * Sukurti programos logerį/logerius
-* Sukurti grafinę vartotojo sąsają su Flask
+* Sukurti grafinę vartotojo sąsają su Tkinter
 * Padaryti, kad Flask atvaizduotų visą mokėjimo grafiką (Pandas?)
 * Padaryti, kad būtų atvaizduoti norimi grafikai apie paskolą (Matplotlib, Searborn)
 
