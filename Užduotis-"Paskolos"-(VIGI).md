@@ -31,7 +31,7 @@
 Linijinio mokėjimo grafiko pavyzdys:
 ![https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg](https://github.com/DonatasNoreika/Python-pamokos/blob/master/paskolos_grafiko_pavyzdys.jpg)
 
-# Papildomai:
+# Papildomai (nebūtina):
 * Padaryti meniu punktą, kurį pasirinkus, parodytų visų prieš tai įvestų užklausų informaciją (papildomai galima padaryti, kad jas galima būtų koreguoti, atspausdinti pasirinktos paskolos išsamią informaciją bei mokėjimo grafiką)
 * Padaryti, kad kiekvieną kartą paskaičiuojant paskolos mokėjimo grafiką, jis būtų išsaugomas .csv faile.
 * Padaryti, kad išjungus programą, įvesti duomenys nedingtų (pickle?)
