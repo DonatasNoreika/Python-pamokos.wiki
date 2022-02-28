@@ -1,3 +1,8 @@
+## Vertinimo kriterijai:
+* Išbaigtumas
+* Kodo kokybė
+* Technologijų panaudojimas
+
 ## Sukurti programą, kuri:
 * Leistų vartotojui įvesti norimos paskolos sumą, palūkanas, terminą
 * Užklausus atspausdintų įvestos norimos paskolos duomenis, bendrą palūkanų sumą bei bendrą gražintiną sumą
