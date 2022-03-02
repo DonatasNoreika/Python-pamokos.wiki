@@ -14,7 +14,7 @@ Pabandyti užpildyti sukurtą duomenų bazę duomenimis
 
 Projektavimui galite naudoti [https://app.sqldbm.com/](https://app.sqldbm.com/)
 
-[Atsakymas](https://github.com/DonatasNoreika/Python-pamokos/blob/master/2021-03-03%2009_56_03-.png) (galimas DB variantas, bet tai nereiškia, kad jis privalo būti būtent toks).
+[Atsakymas](https://github.com/DonatasNoreika/Python-pamokos/blob/master/2021-03-03%2009_56_03-.png) (žiūrėti tik kritiniu atveju ;) ) (galimas DB variantas, bet tai nereiškia, kad jis privalo būti būtent toks).
 
 # 2 etapas - programos UI sukūrimas su SQLAlchemy
 Padaryti programos UI su konsole, naudojant SQLAlchemy (be tiesioginių sql užklausų), kuri:
