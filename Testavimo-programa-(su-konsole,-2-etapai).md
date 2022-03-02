@@ -27,4 +27,4 @@ Padaryti programos UI su konsole, naudojant SQLAlchemy (be tiesioginių sql užk
 
 Jei jūsų 1 etape sukurta duomenų bazė neleidžia padaryti kažkurių iš aprašytų funkcijų, darykite programą pagal savo suprojektuotą duomenų bazę.
 
-[Atsakymas](https://github.com/DonatasNoreika/egzaminavimo_programa_su_konsole) (žiūrėti tik kritiniu atveju ;) )
+[Atsakymas](https://github.com/DonatasNoreika/egzaminavimo_programa_su_konsole) (taip pat žiūrėti tik kritiniu atveju ;) )
