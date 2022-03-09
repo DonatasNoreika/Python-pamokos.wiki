@@ -2,7 +2,7 @@ Parsisiųskite [lentelę "darbuotojai2.db"](https://github.com/robotautas/kursas
 
 1. Išrinkite duomenis apie darbuotoją (asmens kodą, vardą ir pavarde) iš lenteles DARBUOTOJAS,
 kuris gimęs 1988 m. liepos 20 d.
-2. Išrinkite duomenis apie darbuotojus (nuo kada dirba ir gimimo metus) iš lentelės
+2. Išrinkite duomenis apie darbuotojus (nuo kada dirba, asmens kodą) iš lentelės
 DARBUOTOJAS, kurie būtų įsidarbinę nuo 2009 m. spalio 30 d. iki 2012 m. lapkričio 11d.
 3. Išrinkite duomenis apie darbuotojus (vardą, Skyriaus ID ir Projekto ID) iš lentelės
 DARBUOTOJAS, kurie dirba 2 ir 3 skyriuose (panaudoti IN operatorių).
