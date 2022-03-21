@@ -253,5 +253,8 @@ vaikas1 = tevas.vaikai[0]
 tevas.vaikai.remove(vaikas1)
 session.commit()
 ```
+[Užduotis](https://github.com/DonatasNoreika/Python-pamokos/wiki/ORM-2-u%C5%BEduotis)
+
+
 
 [Atsakymai](https://github.com/DonatasNoreika/Python-pamokos/tree/master/Programos/SqlAlchemy-II%20-%20biblioteka%2C%20s%C4%85skaitos) (seni)
