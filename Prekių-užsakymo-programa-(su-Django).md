@@ -5,6 +5,7 @@ Pagal [ORM 2 užduotį](https://github.com/robotautas/kursas/wiki/ORM-2-u%C5%BEd
 * Leistų pridėti (ištrinti, redaguoti) užsakymus ir juos peržiūrėti.
 * Į norimą užsakymą leistų pridėti (ištrinti, redaguoti) prekes ir jų kiekius (eilutėmis). 
 * Tai būtų atvaizduojama pačiame užsakyme.
+* Programą išsaugoti GIT repozitorijoje ir pateikti nuorodą dėstytojui (per užduoties nuorodą).
 
 ![](https://raw.githubusercontent.com/robotautas/kursas/master/DB/db4/uzduotis.png)
 
