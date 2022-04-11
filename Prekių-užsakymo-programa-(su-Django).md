@@ -6,6 +6,8 @@ Pagal [ORM 2 užduotį](https://github.com/robotautas/kursas/wiki/ORM-2-u%C5%BEd
 * Į norimą užsakymą leistų pridėti (ištrinti, redaguoti) prekes ir jų kiekius (eilutėmis). 
 * Tai būtų atvaizduojama pačiame užsakyme.
 
+![](https://raw.githubusercontent.com/robotautas/kursas/master/DB/db4/uzduotis.png)
+
 ## Papildomai (nebūtina):
 Padaryti url, view'us ir frontend (html) puslapius:
 * Leidžiančius pridėti (ištrinti redaguoti) vartotojus, produktus pristatymus.
@@ -14,5 +16,3 @@ Padaryti url, view'us ir frontend (html) puslapius:
 * Kiekviename užsakyme būtų paskaičuojama bendra užsakymo suma (pagal įvestas eilutes)
 * Leistų pakeisti užsakymo statusą.
 * Padaryti vartotojų registraciją, prisijungimus, rodyti tik prisijungusiam vartotojui priskirtus užsakymus ir jų informaciją.
-
-![](https://raw.githubusercontent.com/robotautas/kursas/master/DB/db4/uzduotis.png)
