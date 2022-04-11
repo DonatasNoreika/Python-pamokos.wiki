@@ -11,7 +11,7 @@ Pagal [ORM 2 užduotį](https://github.com/robotautas/kursas/wiki/ORM-2-u%C5%BEd
 
 ## Papildomai (nebūtina):
 Padaryti url, view'us ir frontend (html) puslapius:
-* Leidžiančius pridėti (ištrinti redaguoti) vartotojus, produktus pristatymus.
+* Leidžiančius pridėti (ištrinti redaguoti) vartotojus, produktus, užsakymus.
 * Leidžiančius pridėti užsakymo eilutes (prekes, jų kiekius)
 * Kiekvienoje užsakymo eilutėje būtų paskaičiuojama eilutės suma (prekės kaina * kiekis)
 * Kiekviename užsakyme būtų paskaičuojama bendra užsakymo suma (pagal įvestas eilutes)
