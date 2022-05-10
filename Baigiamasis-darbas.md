@@ -25,5 +25,5 @@ Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 * Pateikti savo programos git repozitorijos nuorodą (įdėti ją į užduotį (assignments) kaip visada).
 * Įtraukite duomenų bazę su darbiniais duomenimis (demo), kad man nereikėtų jų suvedinėti.
 * Įtraukite requirements.txt failą.
-* Pasistenkite nepalikti jautrių duomenų (secret code, email nustatytų ir t.t.)
+* Pasistenkite nepalikti jautrių duomenų (secret key, email nustatymų)
 * Jei su git kažkas nepavyksta, kreipkitės į mane. Sutarsime, kaip kitaip perduoti programą.
