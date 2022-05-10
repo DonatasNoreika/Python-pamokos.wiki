@@ -14,3 +14,7 @@ Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 11. Padaryti, kad vartotojui leistų trinti ir redaguoti savo komentarus.
 12. Padaryti vertimus (puslapis turėtų būti dvejomis kalbomis, pvz. anglų, lietuvių). Padaryti kalbos perjungimo mygtuką.
 ***
+
+## Vertinimo kriterijai
+* Išbaigtumas
+* Kodo kokybė
