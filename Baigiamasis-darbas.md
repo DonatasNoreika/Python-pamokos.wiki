@@ -21,8 +21,8 @@ Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 * Vartotojo sąsajos (ne admin puslapio) patogumas, intuityvumas
 * Dizainas (išvaizda) nevertinamas, bet gali duoti papildomų taškų
 
-## Pateikimas įvertinimui
-* Pateikti programos git repozitorijos kopijos nuorodą
-* Į repozitoriją įtraukite duomenų bazę su darbiniais duomenimis (demo), kad man nereikėtų jų suvedinėti.
-* Į repozitoriją įtraukite requirements.txt failą.
-* Pasistenkite repozitorijoje nepalikti jautrių duomenų (secret code, email nustatytų ir t.t.)
+## Pateikimas įvertinimui (git)
+* Pateikti savo programos git repozitorijos nuorodą (įdėti ją į užduotį (assignments) kaip visada).
+* Įtraukite duomenų bazę su darbiniais duomenimis (demo), kad man nereikėtų jų suvedinėti.
+* Įtraukite requirements.txt failą.
+* Pasistenkite nepalikti jautrių duomenų (secret code, email nustatytų ir t.t.)
