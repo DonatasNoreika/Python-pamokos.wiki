@@ -6,10 +6,10 @@ Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 3. Sukurti puslapį, kuriame būtų atvaizduojami tinklaraščio įrašai. Naujausi būtų atvaizduojami viršuje. 
 4. Įrašai turi būti puslapiuojami.
 5. Pridėti Django pamokose išmoktas vartotojų valdymo funkcijas (login puslapį, registraciją, slaptažodžio keitimą ir t.t.).
-6. Padaryti, kad prisijungusiam vartotojui leistų prie straipsnio parašyti komentarą. Komentaras turi turėti vartotojo vardą, el. paštą (nebūtina), laiką ir tekstą.
-7. Padaryti, kad prisijungusiam vartotojui būtų leista kurti straipsnius (pvz. per CreateView).
-8. Padaryti, kad prisijungusiam vartotojui būtų leista redaguoti ir trinti savo (!) straipsnius (pvz. per UpdateView ir DeleteView).
-9. Padaryti, kad prie kiekvieno straipsnio būtų matomas komentarų kiekis (parašyti atitinkamą @property metodą).
+6. Padaryti, kad prisijungusiam vartotojui būtų leista kurti straipsnius (pvz. per CreateView).
+7. Padaryti, kad prisijungusiam vartotojui būtų leista redaguoti ir trinti savo (!) straipsnius (pvz. per UpdateView ir DeleteView).
+8. Padaryti, kad prie kiekvieno straipsnio būtų matomas komentarų kiekis (parašyti atitinkamą @property metodą).
+9. Padaryti, kad prisijungusiam vartotojui leistų prie straipsnio parašyti komentarą. Komentaras turi turėti vartotojo vardą, el. paštą (nebūtina), laiką ir tekstą.
 10. Padaryti, kad straipsnių sąraše būtų matomos tik straipsnių santraukos (pvz. 2 eilučių) ir nuoroda "Skaityti daugiau". Ją paspaudus, būtų nukreipiama į pilną straipsnio aprašymą (DetailView).
 11. Prie komentaro modelio pridėti vartotojo lauką (ryšį su user). Padaryti, kad vartotojui leistų trinti ir redaguoti savo komentarus.
 12. Padaryti vertimus (puslapis turėtų būti dvejomis kalbomis, pvz. anglų, lietuvių). Padaryti kalbos perjungimo mygtuką.
