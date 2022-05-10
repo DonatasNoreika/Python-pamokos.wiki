@@ -2,7 +2,7 @@
 
 Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 ### 1 etapas
-* Admin puslapyje leistų įvesti straipsnius (jie turi turėti pavadinimą, autorių, laiką (automatiškai nustatomą) ir tekstą).
+* Admin puslapyje leistų įvesti straipsnius. Jie turėtų pavadinimą, autorių, laiką (automatiškai nustatomą) ir tekstą.
 * Teksto įvedimui panaudoti TinyMCE paketą, kad įraše būtų leidžiamas įrašyti ir atvaizduoti ne tik tekstas, bet ir  informacija html formatu.
 * Sukurti puslapį, kuriame būtų atvaizduojami tinklaraščio įrašai. Naujausi būtų atvaizduojami viršuje. 
 * Įrašai turi būti puslapiuojami.
