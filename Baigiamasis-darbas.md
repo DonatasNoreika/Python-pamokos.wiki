@@ -18,7 +18,7 @@ Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 ## Vertinimo kriterijai
 * Užduoties įgyvendinimas (išbaigtumas)
 * Kodo kokybė
-* Vartotojo sąsajos (ne admin puslapio) patogumas, intuityvumas
+* Vartotojo sąsajos (ne admin puslapio) patogumas, "švarumas", intuityvumas
 * Dizainas (išvaizda) nevertinamas, bet gali duoti papildomų taškų
 
 ## Pateikimas įvertinimui (per git)
