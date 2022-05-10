@@ -12,7 +12,7 @@ Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 9. Padaryti, kad prisijungusiam vartotojui leistų prie straipsnio parašyti komentarą. Komentaras turi turėti vartotojo vardą (per ryšį su User), el. paštą (nebūtina), laiką ir tekstą.
 10. Padaryti, kad straipsnių sąraše būtų matomos tik straipsnių santraukos (pvz. 2 eilučių) ir nuoroda "Skaityti daugiau". Ją paspaudus, būtų nukreipiama į pilną straipsnio aprašymą (DetailView).
 11. Padaryti, kad vartotojui leistų trinti ir redaguoti savo komentarus.
-12. Padaryti vertimus (puslapis turėtų būti dvejomis kalbomis, pvz. anglų, lietuvių). Padaryti kalbos perjungimo mygtuką.
+12. Papildomai: padaryti vertimus (puslapis turėtų būti dvejomis kalbomis, pvz. anglų, lietuvių). Padaryti kalbos perjungimo mygtuką.
 ***
 
 ## Vertinimo kriterijai
