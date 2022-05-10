@@ -19,4 +19,5 @@ Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 * Užduoties įgyvendinimas (išbaigtumas)
 * Kodo kokybė
 * Vartotojo sąsajos (ne admin puslapio) patogumas, intuityvumas
-* Dizainas (išvaizda) nevertinama, bet gali duoti papildomų taškų
+* Dizainas (išvaizda) nevertinamas, bet gali duoti papildomų taškų
+
