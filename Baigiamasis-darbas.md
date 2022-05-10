@@ -1,7 +1,7 @@
 ## Baigiamojo darbo užduotis: Tinklaraštis
 
 Naudojantis Django framework'u sukurti tinklaraštį, kuris:
-1. Admin puslapyje (pradžioje) leistų įvesti straipsnius. Jie turėtų pavadinimą, autorių (ryšys su User), laiką (automatiškai nustatomą) ir tekstą.
+1. Leistų įvesti straipsnius. Jie turėtų pavadinimą, autorių (ryšys su User), laiką (automatiškai nustatomą) ir tekstą.
 2. Teksto įvedimui panaudoti TinyMCE paketą, kad įraše būtų leidžiamas įrašyti ir atvaizduoti ne tik tekstas, bet ir  informacija html formatu.
 3. Sukurti puslapį, kuriame būtų atvaizduojami tinklaraščio įrašai. Naujausi būtų atvaizduojami viršuje. 
 4. Įrašai turi būti puslapiuojami.
