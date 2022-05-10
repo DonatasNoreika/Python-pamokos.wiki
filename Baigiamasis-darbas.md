@@ -16,5 +16,5 @@ Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 ***
 
 ## Vertinimo kriterijai
-* Išbaigtumas
+* Užduoties įgyvendinimas (išbaigtumas)
 * Kodo kokybė
