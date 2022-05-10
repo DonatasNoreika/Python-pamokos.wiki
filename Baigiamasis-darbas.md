@@ -8,7 +8,7 @@ Naudojantis Django framework'u sukurti tinklaraštį, kuris:
 5. Pridėti Django pamokose išmoktas vartotojų valdymo funkcijas (login puslapį, registraciją, slaptažodžio keitimą ir t.t.).
 6. Padaryti, kad prisijungusiam vartotojui būtų leista kurti straipsnius (pvz. per CreateView).
 7. Padaryti, kad prisijungusiam vartotojui būtų leista redaguoti ir trinti savo (!) straipsnius (pvz. per UpdateView ir DeleteView).
-8. Padaryti, kad prisijungusiam vartotojui leistų prie straipsnio parašyti komentarą. Komentaras turi turėti vartotojo vardą (per ryšį su User), el. paštą (nebūtina), laiką ir tekstą.
+8. Padaryti, kad prisijungusiam vartotojui leistų prie straipsnio parašyti komentarą. Komentaras turi turėti vartotoją (ryšys su User), el. paštą (nebūtina), laiką ir tekstą.
 9. Padaryti, kad vartotojui leistų trinti ir redaguoti savo komentarus.
 10. Papildomai: Padaryti, kad prie kiekvieno straipsnio būtų matomas komentarų kiekis (parašyti atitinkamą @property metodą).
 11. Papildomai: Padaryti, kad straipsnių sąraše būtų matomos tik straipsnių santraukos (pvz. 2 eilučių) ir nuoroda "Skaityti daugiau". Ją paspaudus, būtų nukreipiama į pilną straipsnio aprašymą (DetailView).
