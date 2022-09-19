@@ -3,7 +3,7 @@ Parsisiųskite [lentelę "darbuotojai.db"](https://github.com/DonatasNoreika/pyt
 1. Išrinkite visus duomenis iš lentelės “DARBUOTOJAI”.
 2. Išrinkite visus duomenis iš stulpelio “GIMIMO_DATA” - lentelėje “DARBUOTOJAS”.
 3. Išrinkite visus duomenis iš stulpelių “VARDAS”,”PAVARDĖ”, “PAREIGOS” - lentelėje “DARBUOTOJAI”.
-4. Išrinkite skirtingas reikšmes iš stulpelio SKYRIUS_PAVADINIMAS - lentelėje “DARBUOTOJAI”.
+4. Išrinkite unikalias reikšmes iš stulpelio SKYRIUS_PAVADINIMAS - lentelėje “DARBUOTOJAI”.
 5. Išrinkite visus duomenis apie darbuotojus, kurie dirba Gamybos skyriuje.
 6. Išrinkite duomenis, kokias pareigas užima Giedrius
 7. Išrinkite visus duomenis apie darbuotojus, kurių gimimo data - 1986-09-19
