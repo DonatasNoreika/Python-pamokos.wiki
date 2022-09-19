@@ -1,7 +1,7 @@
 Parsisiųskite [lentelę "darbuotojai.db"](https://github.com/DonatasNoreika/python1lygis/blob/master/darbuotojai.db), atsidarykite ją programoje [DB Browser for SQLite](https://sqlitebrowser.org/) ir skiltyje "Execute SQL" atlikite šias SQL užklausas:
 
 1. Išrinkite visus duomenis iš lentelės “DARBUOTOJAI”.
-2. Išrinkite visus duomenis iš stulpelio “GIMIMO_DATA” - lentelėje “DARBUOTOJAS”.
+2. Išrinkite visus duomenis iš stulpelio “GIMIMO_DATA” - lentelėje “DARBUOTOJAI”.
 3. Išrinkite visus duomenis iš stulpelių “VARDAS”,”PAVARDĖ”, “PAREIGOS” - lentelėje “DARBUOTOJAI”.
 4. Išrinkite unikalias reikšmes iš stulpelio SKYRIUS_PAVADINIMAS - lentelėje “DARBUOTOJAI”.
 5. Išrinkite visus duomenis apie darbuotojus, kurie dirba Gamybos skyriuje.
