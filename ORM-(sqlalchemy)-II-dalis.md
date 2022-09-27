@@ -91,7 +91,7 @@ class Tevas(Base):
     id = Column(Integer, primary_key=True)
     vardas = Column("Vardas", String)
     pavarde = Column("Pavardė", String)
-    vaikai = relationship("Vaikas")
+    vaikai = relationship("Vaikas", back_populates="tevas")
 
 
 class Vaikas(Base):
@@ -101,7 +101,7 @@ class Vaikas(Base):
     pavarde = Column("Pavardė", String)
     mokymo_istaiga = Column("Mokymo įskaita", String)
     tevas_id = Column(Integer, ForeignKey("tevas.id"))
-    tevas = relationship("Tevas")
+    tevas = relationship("Tevas", back_populates="vaikai")
 
 
 Base.metadata.create_all(engine)
