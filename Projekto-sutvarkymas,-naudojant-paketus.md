@@ -4,7 +4,7 @@
 
 * Paketas - tai katalogas, esantis projekte, turinti __init__.py failą. Jame dedame visus importus ir pagrindinius procesus, naudojamus visuose kituose failuose.
 
-* Programoje rekomenduojama visus failą sudėti į vieną paketą su programos pavadinimu. Išorėje palikti tik paleidžiamąjį failą (ten dedamas Flask paleidimas) ir jį pervardinti, pavyzdžiui į run py.
+* Programoje rekomenduojama visus failus sudėti į vieną paketą su programos pavadinimu. Išorėje palikti tik paleidžiamąjį failą (ten dedamas Flask paleidimas) ir jį pervardinti, pavyzdžiui į run py.
 
 ## Projekto dalis rekomenduojama išskirstyti į tokias atskiras dalis (failus):
 * __init__.py faile kviečiame visus importus, kurie bus bendrai naudojami projekte. Taip pat Flask programos inicijavimas. Atkreipkite dėmesį, kad kai kuriuos importus reikia dėti po app ar db inicijavimo, kad nevyktų konfliktų.
