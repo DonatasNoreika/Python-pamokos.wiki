@@ -310,7 +310,8 @@ Faile query.py:
 ```python
 from app import db, Message
 
-db.create_all()  # sukurs mūsų lentelę DB
+with app.app_context(): # sukurs mūsų lentelę DB
+    db.create_all()  
 
 # Iš karto inicijuosime testams keletą įrašų:
 jonas = Message('Jonas', 'jonas@mail.com', 'Kažkoks labai rimtas atsiliepimas.')
