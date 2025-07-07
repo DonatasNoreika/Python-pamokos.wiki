@@ -5,7 +5,7 @@
 
 ```python
 from sqlalchemy import Column, Integer, String, ForeignKey, create_engine
-from sqlalchemy.ext.declarative import declarative_base
+from sqlalchemy.orm import declarative_base
 from sqlalchemy.orm import relationship, sessionmaker
 
 engine = create_engine('sqlite:///many2one_test.db')
