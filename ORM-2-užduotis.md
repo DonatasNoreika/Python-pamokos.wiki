@@ -6,6 +6,6 @@ Padaryti programą, kurį leistų įvesti asmenis, bankus, asmenims priskirti s�
 * Asmuo gali turėti daug sąskaitų tame pačiame arba skirtinguose bankuose
 
 1. Padaryti duomenų bazės schemą (galima ją parodyti dėstytojui).
-2. Sukurti programą su UI konsolėje, kuri leistų įvesti asmenis, bankus, sąskaitas. Leistų vartotojui peržiūrėti savo sąskaitas ir jų informaciją, pridėti arba nuimti iš jų pinigų. Taip pat leistų bendrai peržiūrėti visus bankus, vartotojus, sąskaitas ir jų informaciją.
+2. Sukurti programą su UI konsolėje (panaudojus Sqlalchemy ORM), kuri leistų įvesti asmenis, bankus, sąskaitas. Leistų vartotojui peržiūrėti savo sąskaitas ir jų informaciją, pridėti arba nuimti iš jų pinigų. Taip pat leistų bendrai peržiūrėti visus bankus, vartotojus, sąskaitas ir jų informaciją.
 
 [Atsakymas](https://github.com/DonatasNoreika/asmenys_saskaitos_bankai)
