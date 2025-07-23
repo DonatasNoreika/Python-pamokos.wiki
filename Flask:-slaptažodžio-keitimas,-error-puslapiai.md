@@ -165,7 +165,7 @@ Paaiškinimai:
 
 ## Žetono (token) sugeneravimo metodas:
 ```python
-from itsdangerous import TimedJSONWebSignatureSerializer as Serializer
+from itsdangerous import URLSafeTimedSerializer as Serializer
 
 class Vartotojas(db.Model, UserMixin):
     __tablename__ = "vartotojas"
@@ -175,9 +175,9 @@ class Vartotojas(db.Model, UserMixin):
     nuotrauka = db.Column(db.String(20), nullable=False, default='default.jpg')
     slaptazodis = db.Column("Slaptažodis", db.String(60), unique=True, nullable=False)
 
-    def get_reset_token(self, expires_sec=1800):
-        s = Serializer(app.config['SECRET_KEY'], expires_sec)
-        return s.dumps({'user_id': self.id}).decode('utf-8')
+    def get_reset_token(self):
+        s = Serializer(app.config['SECRET_KEY'])
+        return s.dumps({'user_id': self.id})
 ```
 * Iš itsdangerous importuojame serializatorių
 * Jam paduodame mūsų programos SECRET_KEY ir laiką, kurį žetonas bus aktyvus
