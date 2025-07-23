@@ -67,7 +67,7 @@ Eilutėje <a href="{{ url_for('reset_request') }}">Pamiršote slaptažodį?</a> 
 def reset_request():
     if current_user.is_authenticated:
         return redirect(url_for('home'))
-    form = forms.UzklausosAtnaujinimoForma()
+    form = UzklausosAtnaujinimoForma()
     if form.validate_on_submit():
         user = Vartotojas.query.filter_by(el_pastas=form.el_pastas.data).first()
         send_reset_email(user)
@@ -194,7 +194,7 @@ def reset_token(token):
     if user is None:
         flash('Užklausa netinkama arba pasibaigusio galiojimo', 'warning')
         return redirect(url_for('reset_request'))
-    form = forms.SlaptazodzioAtnaujinimoForma()
+    form = SlaptazodzioAtnaujinimoForma()
     if form.validate_on_submit():
         hashed_password = bcrypt.generate_password_hash(form.slaptazodis.data).decode('utf-8')
         user.slaptazodis = hashed_password
