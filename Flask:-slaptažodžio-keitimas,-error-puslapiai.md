@@ -149,7 +149,8 @@ def send_reset_email(user):
     {url_for('reset_token', token=token, _external=True)}
     Jei jūs nedarėte šios užklausos, nieko nedarykite ir slaptažodis nebus pakeistas.
     '''
-    mail.send(msg)
+    print(msg.body)
+    # mail.send(msg)
 ```
 Paaiškinimai:
 * Iš flask_mail importuojami reikiami dalykai
