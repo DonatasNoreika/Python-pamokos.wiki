@@ -42,7 +42,9 @@ Tam, kad vartotojas galėtų pasikeisti pamirštą slaptažodį, sukursime jam l
                 </div>
             </fieldset>
             <div class="form-group">
-                {{ form.submit(class="btn btn-outline-info") }}
+            {{ form.submit(class="btn btn-outline-info") }}
+            </div>
+            <div class="form-group">
                 <small class="text-muted ml-2">
                     <a href="{{ url_for('reset_request') }}">Pamiršote slaptažodį?</a>
                 </small>
