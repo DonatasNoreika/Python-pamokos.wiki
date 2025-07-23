@@ -180,7 +180,7 @@ class Vartotojas(db.Model, UserMixin):
         return s.dumps({'user_id': self.id})
 ```
 * Iš itsdangerous importuojame serializatorių
-* Jam paduodame mūsų programos SECRET_KEY ir laiką, kurį žetonas bus aktyvus
+* Jam paduodame mūsų programos SECRET_KEY
 * Gražiname sugeneruotą kodą (žetoną), kuris bus įdedamas į laikiną nuorodą pašte
 
 ## Kai vartotojas paspaudžia nuorodą laiške
