@@ -230,7 +230,7 @@ class Vartotojas(db.Model, UserMixin):
             user_id = s.loads(token)['user_id']
         except:
             return None
-        return Vartotojas.query.get(user_id)
+        return db.session.get(Vartotojas, user_id)
 ```
 * Statinis metodas verify_reset_token(token) inicijuoja serializatorių.
 * Iš jo bandomas gauti vartotojo ID
