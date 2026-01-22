@@ -19,5 +19,5 @@ darbuotojus, kurie nedirba jokiame skyriuje (skyriaus pavadinimą pasiimkite iš
 SKYRIUS).
 10. 1# punkto užklausą pataisykite taip, kad rodytų tik tuos vardus ir projektų pavadinimus
 kuriuose dirba daugiau nei 4 darbuotojai.
-11. Naujame stulpeyje parodyti kiekvieno darbuotojo bazinio atlyginimo ir priedų sumą.
+11. Rezultatuose, papildomame stulpelyje parodyti kiekvieno darbuotojo bazinio atlyginimo ir priedų sumą.
 12. Parodyti bendrą atlyginimų, priedų sumą, vidutinį, maksimalų, minimalų atlyginimą.
